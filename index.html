@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilola Islomova — Academic Portfolio</title>
+  <meta name="description" content="Hilola Eshxonovna Islomova — Independent Researcher, Senior Lecturer, IT Specialist, Frontend Developer. Axborot texnologiyalari, elektron kutubxonalar va sun'iy intellekt agentlari." />
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0F2537',
+              light: '#132F4C',
+              dark: '#091724',
+            },
+            teal: {
+              DEFAULT: '#0D9488',
+              dark: '#008080',
+              light: '#14B8A6',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#EAB308',
+              soft: '#FEF9C3',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1E293B;
+      background-color: #FFFFFF;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .hero-pattern {
+      background-color: #0F2537;
+      background-image: 
+        radial-gradient(at 15% 20%, rgba(13, 148, 136, 0.25) 0px, transparent 50%),
+        radial-gradient(at 85% 80%, rgba(212, 175, 55, 0.16) 0px, transparent 50%),
+        linear-gradient(135deg, #091724 0%, #0F2537 50%, #132F4C 100%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .gold-gradient-border {
+      position: relative;
+      background: #FFFFFF;
+      border: 2px solid #D4AF37;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8FAFC;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0F2537;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-teal selection:text-white">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 md:h-20">
+        <!-- Brand / Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center font-display font-bold text-lg shadow-sm group-hover:bg-teal group-hover:text-white transition-colors">
+            HI
+          </div>
+          <div>
+            <span class="block font-display font-bold text-navy text-base sm:text-lg tracking-tight leading-none">HILOLA ISLOMOVA</span>
+            <span class="block text-[11px] font-medium text-teal uppercase tracking-widest mt-1" data-i18n="nav_subtitle">Academic Portfolio</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-1">
+          <a href="#home" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy hover:bg-slate-100 transition" data-i18n="nav_home">Bosh sahifa</a>
+          <a href="#biography" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy hover:bg-slate-100 transition" data-i18n="nav_bio">Tarjimai hol</a>
+          <a href="#research" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy hover:bg-slate-100 transition" data-i18n="nav_research">Ilmiy faoliyat</a>
+          <a href="#publications" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy hover:bg-slate-100 transition" data-i18n="nav_pubs">Ilmiy nashrlar</a>
+          <a href="#software" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy hover:bg-slate-100 transition" data-i18n="nav_software">Dasturiy ishlanmalar</a>
+          <a href="#ai-lab" class="px-3 py-2 rounded-lg text-sm font-medium text-teal-dark font-semibold hover:bg-teal/10 transition flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-teal animate-pulse"></span>
+            <span data-i18n="nav_ai">AI Research Lab</span>
+          </a>
+          <a href="#awards" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy hover:bg-slate-100 transition" data-i18n="nav_awards">Mukofotlar</a>
+          <a href="#contact" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy hover:bg-slate-100 transition" data-i18n="nav_contact">Bog‘lanish</a>
+        </nav>
+
+        <!-- Language Switcher & Mobile Menu Toggle -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <div class="inline-flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200" role="group" aria-label="Language Switcher">
+            <button onclick="setLanguage('uz')" id="btn-uz" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition bg-navy text-white shadow-sm">UZ</button>
+            <button onclick="setLanguage('en')" id="btn-en" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition text-slate-600 hover:text-navy">EN</button>
+            <button onclick="setLanguage('ru')" id="btn-ru" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition text-slate-600 hover:text-navy">RU</button>
+          </div>
+
+          <!-- Mobile menu button -->
+          <button id="mobile-menu-btn" class="xl:hidden p-2.5 rounded-xl text-navy hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-1 shadow-lg">
+      <a href="#home" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100" data-i18n="nav_home">Bosh sahifa</a>
+      <a href="#biography" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100" data-i18n="nav_bio">Tarjimai hol</a>
+      <a href="#research" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100" data-i18n="nav_research">Ilmiy faoliyat</a>
+      <a href="#publications" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100" data-i18n="nav_pubs">Ilmiy nashrlar</a>
+      <a href="#software" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100" data-i18n="nav_software">Dasturiy ishlanmalar</a>
+      <a href="#ai-lab" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-teal-dark hover:bg-teal/10" data-i18n="nav_ai">AI Research Lab</a>
+      <a href="#awards" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100" data-i18n="nav_awards">Mukofotlar</a>
+      <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100" data-i18n="nav_contact">Bog‘lanish</a>
+    </div>
+  </header>
+
+  <!-- 1. HERO / LARGE BANNER -->
+  <section id="home" class="hero-pattern text-white relative overflow-hidden">
+    <!-- Subtle decorative grid overlay -->
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 28px 28px;"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-28 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/40 text-gold text-xs font-semibold tracking-wider uppercase">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>ACADEMIC PORTFOLIO · HILOLA ISLOMOVA</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight leading-tight">
+            <span class="block text-white">Hilola Eshxonovna</span>
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-gold via-amber-200 to-teal-light mt-1">Islomova</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl font-semibold text-teal-light tracking-wide" data-i18n="hero_motto_short">
+            Ilm-fan. Texnologiya. Innovatsiya.
+          </p>
+
+          <div class="flex flex-wrap gap-2 text-xs sm:text-sm font-medium text-slate-200">
+            <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/10">Independent Researcher</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/10">Senior Lecturer</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/10">IT Specialist</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/10">Frontend Developer</span>
+          </div>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_desc">
+            Axborot texnologiyalari, elektron kutubxonalar, avtomatlashtirilgan axborot tizimlari va sun’iy intellekt yo‘nalishlarida ilmiy hamda amaliy faoliyat olib boruvchi tadqiqotchi.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#publications" class="px-6 py-3.5 rounded-xl bg-teal hover:bg-teal-dark text-white font-semibold text-sm shadow-lg shadow-teal/25 transition flex items-center gap-2">
+              <i class="fa-solid fa-book-open"></i>
+              <span data-i18n="btn_publications">Ilmiy nashrlar (177+)</span>
+            </a>
+            <a href="#ai-lab" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm transition flex items-center gap-2">
+              <i class="fa-solid fa-microchip text-gold"></i>
+              <span>AI Research Lab</span>
+            </a>
+            <a href="https://scholar.google.com/citations?user=_MTEup8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="px-4 py-3.5 rounded-xl text-gold hover:text-amber-300 font-semibold text-sm transition flex items-center gap-2">
+              <span>Google Scholar</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Content: Key Metrics Cards -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+              <h2 class="text-sm font-bold uppercase tracking-wider text-gold" data-i18n="metrics_title">Ilmiy faoliyat raqamlarda</h2>
+              <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <!-- Metric 1 -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-navy-dark/70 border border-white/10 hover:border-teal/50 transition">
+                <div class="text-3xl sm:text-4xl font-display font-extrabold text-white">24</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-snug" data-i18n="metric_1">O‘quv-uslubiy qo‘llanma va monografiya</p>
+              </div>
+
+              <!-- Metric 2 -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-navy-dark/70 border border-white/10 hover:border-teal/50 transition">
+                <div class="text-3xl sm:text-4xl font-display font-extrabold text-teal-light">177</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-snug" data-i18n="metric_2">Ilmiy maqola, tezis va konferensiya ma’ruzalari</p>
+              </div>
+
+              <!-- Metric 3 -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-navy-dark/70 border border-white/10 hover:border-gold/50 transition">
+                <div class="text-lg sm:text-xl font-display font-bold text-gold">DGU № 05707</div>
+                <p class="text-xs text-slate-300 mt-1.5 leading-snug" data-i18n="metric_3">Dasturiy ta’minot uchun davlat guvohnomasi</p>
+              </div>
+
+              <!-- Metric 4 -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-navy-dark/70 border border-white/10 hover:border-gold/50 transition">
+                <div class="text-lg sm:text-xl font-display font-bold text-amber-300 flex items-center gap-1.5">
+                  <i class="fa-solid fa-award"></i>
+                  <span data-i18n="metric_4_title">Laureat</span>
+                </div>
+                <p class="text-xs text-slate-300 mt-1.5 leading-snug" data-i18n="metric_4">Alisher Navoiy nomidagi davlat stipendiyasi</p>
+              </div>
+            </div>
+
+            <!-- Quick Research Focus Tags -->
+            <div class="mt-6 pt-5 border-t border-white/10">
+              <p class="text-xs text-slate-400 uppercase tracking-wider mb-3" data-i18n="hero_focus_label">Tadqiqot yo‘nalishlari:</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs px-2.5 py-1 rounded-md bg-teal/20 text-teal-light border border-teal/30">Elektron kutubxonalar & KARMAT</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-white/10 text-slate-200">Axborot tizimlari & DB</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-white/10 text-slate-200">Dasturiy ta’minot & IT</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-gold/20 text-gold border border-gold/30">Autonomous AI Agents</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. MEN HAQIMDA (ABOUT) & ASOSIY TADQIQOT YO'NALISHLARI -->
+  <section id="about" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <!-- About Bio Text -->
+        <div class="lg:col-span-6 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-teal" data-i18n="about_badge">Akademik profil</span>
+            <h2 class="text-2xl sm:text-3xl font-display font-bold text-navy mt-1" data-i18n="about_title">Men haqimda</h2>
+            <div class="w-16 h-1 bg-gold rounded-full mt-3"></div>
+          </div>
+
+          <div class="space-y-4 text-slate-600 leading-relaxed text-base">
+            <p data-i18n="about_p1">
+              <strong class="text-navy">Hilola Eshxonovna Islomova</strong> — axborotlashtirish, axborot-kutubxona tizimlari, dasturiy ta’minot va raqamli texnologiyalar yo‘nalishlarida ilmiy-pedagogik hamda amaliy faoliyat olib boruvchi mutaxassis.
+            </p>
+            <p data-i18n="about_p2">
+              U korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi (<strong class="text-navy">KARMAT</strong>) ishlab chiquvchilaridan biri hisoblanadi. Elektron kutubxonalar yaratish, axborot resurslarini integratsiyalash, ma’lumotlar bazalarini shakllantirish va axborot tizimlarini joriy etish bo‘yicha ilmiy va amaliy tajribaga ega.
+            </p>
+            <p data-i18n="about_p3">
+              Professional faoliyati davomida pedagog, mustaqil tadqiqotchi, tizim tahlilchisi, dasturiy ta’minot testlovchisi va Frontend Developer sifatida faoliyat yuritgan.
+            </p>
+            <p data-i18n="about_p4">
+              Hozirgi ilmiy izlanishlari mustaqil qaror qabul qilish, o‘z faoliyatini tekshirish, xatolarni aniqlash va xavfsiz tuzatish imkoniyatiga ega <strong class="text-teal-dark">sun’iy intellekt agentlari arxitekturasini</strong> ishlab chiqishga qaratilgan.
+            </p>
+          </div>
+
+          <!-- Scientific Motto Box -->
+          <div class="p-6 rounded-2xl bg-slate-50 border-l-4 border-gold shadow-sm">
+            <div class="flex items-center gap-2 text-navy font-bold text-sm uppercase tracking-wider mb-2">
+              <i class="fa-solid fa-quote-left text-gold"></i>
+              <span data-i18n="motto_title">Ilmiy shior</span>
+            </div>
+            <p class="text-slate-700 italic font-medium leading-relaxed" data-i18n="motto_text">
+              «Bilimlarni raqamlashtirish, texnologiyalarni takomillashtirish va innovatsion yechimlar yaratish orqali axborotlashgan jamiyat rivojiga hissa qo‘shish.»
+            </p>
+          </div>
+        </div>
+
+        <!-- 6 Core Research Directions -->
+        <div class="lg:col-span-6">
+          <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/80">
+            <div class="mb-6">
+              <span class="text-xs font-bold uppercase tracking-widest text-teal" data-i18n="directions_badge">Ilmiy ustuvorliklar</span>
+              <h3 class="text-xl sm:text-2xl font-display font-bold text-navy mt-1" data-i18n="directions_title">Asosiy tadqiqot yo‘nalishlari</h3>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/70 shadow-sm hover:border-teal transition">
+                <div class="w-9 h-9 rounded-xl bg-navy/5 text-navy font-bold flex items-center justify-center text-sm mb-3">01</div>
+                <h4 class="font-semibold text-navy text-sm leading-snug" data-i18n="dir_1">Axborot-kutubxona tizimlarini avtomatlashtirish</h4>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/70 shadow-sm hover:border-teal transition">
+                <div class="w-9 h-9 rounded-xl bg-teal/10 text-teal-dark font-bold flex items-center justify-center text-sm mb-3">02</div>
+                <h4 class="font-semibold text-navy text-sm leading-snug" data-i18n="dir_2">Elektron kutubxonalar va raqamli axborot resurslari</h4>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/70 shadow-sm hover:border-teal transition">
+                <div class="w-9 h-9 rounded-xl bg-navy/5 text-navy font-bold flex items-center justify-center text-sm mb-3">03</div>
+                <h4 class="font-semibold text-navy text-sm leading-snug" data-i18n="dir_3">Bibliografik va autoritet ma’lumotlar bazalari</h4>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/70 shadow-sm hover:border-teal transition">
+                <div class="w-9 h-9 rounded-xl bg-teal/10 text-teal-dark font-bold flex items-center justify-center text-sm mb-3">04</div>
+                <h4 class="font-semibold text-navy text-sm leading-snug" data-i18n="dir_4">Axborot xavfsizligi va ma’lumotlar bazalarini boshqarish</h4>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/70 shadow-sm hover:border-teal transition">
+                <div class="w-9 h-9 rounded-xl bg-navy/5 text-navy font-bold flex items-center justify-center text-sm mb-3">05</div>
+                <h4 class="font-semibold text-navy text-sm leading-snug" data-i18n="dir_5">Dasturiy ta’minotni ishlab chiqish va testlash</h4>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-gold/50 shadow-sm hover:border-gold transition">
+                <div class="w-9 h-9 rounded-xl bg-gold/20 text-navy font-bold flex items-center justify-center text-sm mb-3">06</div>
+                <h4 class="font-semibold text-navy text-sm leading-snug" data-i18n="dir_6">Sun’iy intellekt va avtonom AI agentlari arxitekturasi</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TARJIMAI HOL (BIOGRAPHY) -->
+  <section id="biography" class="py-16 md:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal">01 · BIOGRAPHY</span>
+        <h2 class="text-2xl sm:text-4xl font-display font-bold text-navy mt-1" data-i18n="bio_title">Tarjimai hol</h2>
+        <p class="text-slate-600 mt-3 text-base" data-i18n="bio_birth">
+          Hilola Eshxonovna Islomova 1987-yil 14-aprelda Samarqand viloyati, Paxtachi tumani, Urg‘uch mahallasida tavallud topgan.
+        </p>
+      </div>
+
+      <!-- Current Role Highlight Card -->
+      <div class="mb-12 p-6 sm:p-8 rounded-3xl bg-navy text-white shadow-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="space-y-2">
+          <span class="inline-block px-3 py-1 rounded-full bg-teal/20 text-teal-light text-xs font-bold uppercase tracking-wider" data-i18n="bio_current_badge">Hozirgi professional faoliyati</span>
+          <h3 class="text-lg sm:text-xl font-display font-bold text-white leading-snug" data-i18n="bio_current_role">
+            Oliy ta’lim tizimi kadrlarini qayta tayyorlash va malakasini oshirish instituti «Axborot texnologiyalari» kafedrasi katta o‘qituvchisi hamda axborotlashtirish sohasida mustaqil tadqiqotchi.
+          </h3>
+        </div>
+        <div class="shrink-0 w-14 h-14 rounded-2xl bg-gold/20 border border-gold/40 flex items-center justify-center text-gold text-2xl">
+          <i class="fa-solid fa-university"></i>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10">
+        <!-- Education Column -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-teal/10 text-teal-dark flex items-center justify-center">
+              <i class="fa-solid fa-user-graduate text-lg"></i>
+            </div>
+            <h3 class="text-xl font-display font-bold text-navy" data-i18n="bio_edu_title">Ta’lim</h3>
+          </div>
+
+          <div class="relative pl-6 border-l-2 border-slate-200 space-y-6">
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-gold border-2 border-white"></span>
+              <span class="text-xs font-bold text-teal-dark bg-teal/10 px-2.5 py-0.5 rounded-md">2010–2012</span>
+              <h4 class="font-bold text-navy mt-1.5" data-i18n="edu_1_title">Magistratura</h4>
+              <p class="text-sm text-slate-600 mt-0.5" data-i18n="edu_1_desc">Abdulla Qodiriy nomidagi Toshkent davlat madaniyat instituti</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-teal border-2 border-white"></span>
+              <span class="text-xs font-bold text-teal-dark bg-teal/10 px-2.5 py-0.5 rounded-md">2006–2010</span>
+              <h4 class="font-bold text-navy mt-1.5" data-i18n="edu_2_title">Bakalavriat</h4>
+              <p class="text-sm text-slate-600 mt-0.5" data-i18n="edu_2_desc">Abdulla Qodiriy nomidagi Toshkent davlat madaniyat instituti</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-navy border-2 border-white"></span>
+              <span class="text-xs font-bold text-navy bg-slate-100 px-2.5 py-0.5 rounded-md">2003–2006</span>
+              <h4 class="font-bold text-navy mt-1.5" data-i18n="edu_3_title">Akademik litsey</h4>
+              <p class="text-sm text-slate-600 mt-0.5" data-i18n="edu_3_desc">O‘zbekiston Milliy universiteti qoshidagi S.H. Sirojiddinov nomidagi akademik litsey</p>
+            </div>
+          </div>
+
+          <!-- Professional Competencies -->
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <h4 class="text-sm font-bold uppercase tracking-wider text-navy mb-4" data-i18n="skills_title">Kasbiy kompetensiyalar</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-medium" data-i18n="skill_1">Axborot tizimlarini tahlil qilish</span>
+              <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-medium" data-i18n="skill_2">Ma’lumotlar bazalarini shakllantirish</span>
+              <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-medium" data-i18n="skill_3">Billing va CRM tizimlari</span>
+              <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-medium" data-i18n="skill_4">Dasturiy ta’minotni testlash</span>
+              <span class="px-3 py-1.5 rounded-xl bg-teal/10 text-teal-dark text-xs font-semibold" data-i18n="skill_5">Frontend dasturlash</span>
+              <span class="px-3 py-1.5 rounded-xl bg-teal/10 text-teal-dark text-xs font-semibold" data-i18n="skill_6">Elektron kutubxona platformalarini yaratish</span>
+              <span class="px-3 py-1.5 rounded-xl bg-navy text-gold text-xs font-semibold" data-i18n="skill_7">Sun’iy intellekt agentlari arxitekturasi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Career Experience Column -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-navy/10 text-navy flex items-center justify-center">
+              <i class="fa-solid fa-briefcase text-lg"></i>
+            </div>
+            <h3 class="text-xl font-display font-bold text-navy" data-i18n="bio_exp_title">Professional faoliyat</h3>
+          </div>
+
+          <div class="relative pl-6 border-l-2 border-slate-200 space-y-6">
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-gold border-2 border-white"></span>
+              <span class="text-xs font-bold text-navy bg-gold/20 px-2.5 py-0.5 rounded-md">2016–2017</span>
+              <h4 class="font-bold text-navy mt-1.5" data-i18n="exp_1_role">Dasturiy ta’minotlarni ishlab chiqish bo‘limining oliy toifali muhandisi</h4>
+              <p class="text-sm text-slate-600 mt-0.5" data-i18n="exp_1_org">«O‘zbektelekom» AK «Billing Telekom» filiali</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-teal border-2 border-white"></span>
+              <span class="text-xs font-bold text-teal-dark bg-teal/10 px-2.5 py-0.5 rounded-md">2014–2015</span>
+              <h4 class="font-bold text-navy mt-1.5" data-i18n="exp_2_role">Axborot-resurs markazi bo‘lim boshlig‘i</h4>
+              <p class="text-sm text-slate-600 mt-0.5" data-i18n="exp_2_org">O‘zbekiston davlat jahon tillari universiteti (O‘zDJTU)</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-teal border-2 border-white"></span>
+              <span class="text-xs font-bold text-teal-dark bg-teal/10 px-2.5 py-0.5 rounded-md">2013–2016</span>
+              <h4 class="font-bold text-navy mt-1.5" data-i18n="exp_3_role">Katta o‘qituvchi</h4>
+              <p class="text-sm text-slate-600 mt-0.5" data-i18n="exp_3_org">O‘rta maxsus, kasb-hunar ta’limi tizimi kadrlarining malakasini oshirish va qayta tayyorlash instituti</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-navy border-2 border-white"></span>
+              <span class="text-xs font-bold text-navy bg-slate-100 px-2.5 py-0.5 rounded-md">2012–2014</span>
+              <h4 class="font-bold text-navy mt-1.5" data-i18n="exp_4_role">Katta o‘qituvchi</h4>
+              <p class="text-sm text-slate-600 mt-0.5" data-i18n="exp_4_org">Muhammad al-Xorazmiy nomidagi Toshkent axborot texnologiyalari universiteti (TATU) huzuridagi malaka oshirish tarmog‘i</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ILMIY FAOLIYAT (RESEARCH ACTIVITIES) -->
+  <section id="research" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal">02 · RESEARCH ACTIVITIES</span>
+        <h2 class="text-2xl sm:text-4xl font-display font-bold text-navy mt-1" data-i18n="res_title">Ilmiy faoliyat va loyihalar</h2>
+        <p class="text-slate-600 mt-3 text-base" data-i18n="res_subtitle">
+          Hilola Islomovaning ilmiy faoliyati axborot-kutubxona tizimlarini avtomatlashtirish, elektron kutubxonalar, ma’lumotlar bazalari, axborot xavfsizligi va raqamli texnologiyalarni rivojlantirish masalalariga bag‘ishlangan.
+        </p>
+      </div>
+
+      <!-- 5 Research Projects Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <!-- Project 1 -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-navy text-white text-xs font-bold">2012–2016</span>
+              <i class="fa-solid fa-shield-halved text-teal text-lg"></i>
+            </div>
+            <h3 class="text-lg font-display font-bold text-navy mb-2" data-i18n="proj_1_title">Axborot-kutubxona tarmoqlarining axborot xavfsizligi</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="proj_1_desc">
+              Axborot-kutubxona tarmoqlarining axborot xavfsizligini ta’minlashga qaratilgan ilmiy-tadqiqot loyihasi doirasida ishtirok etgan.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-navy text-white text-xs font-bold">2013–2014</span>
+              <i class="fa-solid fa-network-wired text-teal text-lg"></i>
+            </div>
+            <h3 class="text-lg font-display font-bold text-navy mb-2" data-i18n="proj_2_title">Virtual korporativ kutubxona tizimi</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="proj_2_desc">
+              O‘zbekiston Respublikasi Fanlar akademiyasining Asosiy kutubxonasi va ilmiy-tadqiqot institutlari kutubxonalari axborot resurslarini integratsiyalash loyihasida kichik ilmiy xodim sifatida faoliyat yuritgan.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-navy text-white text-xs font-bold">2013–2014</span>
+              <i class="fa-solid fa-book-atlas text-teal text-lg"></i>
+            </div>
+            <h3 class="text-lg font-display font-bold text-navy mb-2" data-i18n="proj_3_title">Elektron kutubxonalar axborot tarmog‘i</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="proj_3_desc">
+              O‘rta maxsus va kasb-hunar ta’limi muassasalari axborot-resurs markazlari uchun yagona korporativ elektron kutubxona tizimini shakllantirish ishlarida qatnashgan.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-navy text-white text-xs font-bold">2012–2014</span>
+              <i class="fa-solid fa-database text-teal text-lg"></i>
+            </div>
+            <h3 class="text-lg font-display font-bold text-navy mb-2" data-i18n="proj_4_title">Avtoritet yozuvlari elektron ma’lumotlar bazasi</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="proj_4_desc">
+              O‘zbekistonlik atoqli shaxslarning biografik ma’lumotlarini tizimlashtirish va elektron ma’lumotlar bazasini yaratish bo‘yicha tadqiqotlarda ishtirok etgan.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-md transition flex flex-col justify-between md:col-span-2 lg:col-span-2">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-teal text-white text-xs font-bold">2017 · USAID / UNDP</span>
+              <i class="fa-solid fa-scale-balanced text-gold text-lg"></i>
+            </div>
+            <h3 class="text-lg font-display font-bold text-navy mb-2" data-i18n="proj_5_title">O‘zbekistonda qonun ustuvorligi yo‘lida hamkorlik</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="proj_5_desc">
+              O‘zbekiston Respublikasi Oliy sudi, USAID va BMT Taraqqiyot Dasturi (UNDP) hamkorligidagi xalqaro loyihada ishtirok etgan.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Master's Thesis Card -->
+      <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-navy to-navy-light text-white shadow-lg border border-navy-light">
+        <div class="flex flex-col md:flex-row gap-6 items-start md:items-center">
+          <div class="w-14 h-14 rounded-2xl bg-gold text-navy flex items-center justify-center shrink-0 text-2xl shadow-md">
+            <i class="fa-solid fa-feather-pointed"></i>
+          </div>
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold" data-i18n="thesis_badge">Magistrlik tadqiqoti</span>
+            <h3 class="text-xl sm:text-2xl font-display font-bold text-white" data-i18n="thesis_title">
+              Alisher Navoiy asarlarining elektron katalogi va to‘liq matnli ma’lumotlar bazasini yaratish
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed" data-i18n="thesis_desc">
+              Tadqiqotda Alisher Navoiy adabiy merosini raqamlashtirish, elektron kutubxona platformasini ishlab chiqish, ma’lumotlarni tizimlashtirish va elektron qidiruv mexanizmlarini takomillashtirish masalalari o‘rganilgan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ILMIY NASHRLAR (PUBLICATIONS) -->
+  <section id="publications" class="py-16 md:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-teal">03 · SCIENTIFIC PUBLICATIONS</span>
+          <h2 class="text-2xl sm:text-4xl font-display font-bold text-navy mt-1" data-i18n="pubs_title">Ilmiy nashrlar</h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base" data-i18n="pubs_subtitle">
+            24 ta o‘quv-uslubiy qo‘llanma va monografiya, 177 ta ilmiy maqola, tezis va xalqaro konferensiya ma’ruzalari.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap gap-2" id="pub-filters">
+          <button onclick="filterPubs('all')" class="pub-tab active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy text-white transition" data-i18n="tab_all">Barchasi (17)</button>
+          <button onclick="filterPubs('monograph')" class="pub-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-navy transition" data-i18n="tab_mono">Monografiya va qo‘llanmalar (6)</button>
+          <button onclick="filterPubs('article')" class="pub-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-navy transition" data-i18n="tab_art">Ilmiy maqolalar (6)</button>
+          <button onclick="filterPubs('conference')" class="pub-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-navy transition" data-i18n="tab_conf">Konferensiyalar (5)</button>
+        </div>
+      </div>
+
+      <!-- Publications List Container -->
+      <div class="grid md:grid-cols-2 gap-4 mb-10" id="publications-grid">
+        <!-- Monographs (6) -->
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="monograph">
+          <span class="px-2.5 py-1 rounded-lg bg-gold/20 text-navy font-bold text-xs shrink-0">2011</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_mono">Monografiya / Qo‘llanma</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Korporativ elektron kutubxona: yaratish texnologiyasi va ma’lumotlar bazasini shakllantirish.</h4>
+            <p class="text-xs text-slate-500 mt-1">Toshkent, 2011</p>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="monograph">
+          <span class="px-2.5 py-1 rounded-lg bg-gold/20 text-navy font-bold text-xs shrink-0">2012</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_mono">Monografiya / Qo‘llanma</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi elektron katalogi ma’lumotlar bazasini shakllantirish.</h4>
+            <p class="text-xs text-slate-500 mt-1">Toshkent, 2012</p>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="monograph">
+          <span class="px-2.5 py-1 rounded-lg bg-gold/20 text-navy font-bold text-xs shrink-0">2014</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_mono">O‘quv-uslubiy qo‘llanma</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">ARMAT tizimidan foydalanuvchilar uchun yo‘riqnoma.</h4>
+            <p class="text-xs text-slate-500 mt-1">Toshkent, 2014</p>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="monograph">
+          <span class="px-2.5 py-1 rounded-lg bg-gold/20 text-navy font-bold text-xs shrink-0">2014</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_mono">Monografiya / Qo‘llanma</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Axborot-kutubxona muassasalarining avtomatlashtirilgan tizimi.</h4>
+            <p class="text-xs text-slate-500 mt-1">Toshkent, 2014</p>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="monograph">
+          <span class="px-2.5 py-1 rounded-lg bg-gold/20 text-navy font-bold text-xs shrink-0">2015</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_mono">O‘quv-uslubiy qo‘llanma</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">ARMAT-U tizimida elektron kataloglashtirish.</h4>
+            <p class="text-xs text-slate-500 mt-1">Toshkent, 2015</p>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="monograph">
+          <span class="px-2.5 py-1 rounded-lg bg-gold/20 text-navy font-bold text-xs shrink-0">2015</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_mono">Monografiya / Qo‘llanma</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Davriy nashrlarni elektron kataloglashtirish va autoritet fayllarni yaratish texnologiyasi.</h4>
+            <p class="text-xs text-slate-500 mt-1">Toshkent, 2015</p>
+          </div>
+        </div>
+
+        <!-- Scientific Articles (6) -->
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="article">
+          <span class="w-8 h-8 rounded-lg bg-teal/10 text-teal-dark flex items-center justify-center shrink-0 mt-0.5"><i class="fa-regular fa-file-lines"></i></span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="badge_art">Ilmiy maqola</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Elektron kataloglashtirishda bibliografik ko‘rsatkichlardan foydalanish.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="article">
+          <span class="w-8 h-8 rounded-lg bg-teal/10 text-teal-dark flex items-center justify-center shrink-0 mt-0.5"><i class="fa-regular fa-file-lines"></i></span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="badge_art">Ilmiy maqola</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Axborot-resurs markazlarining avtomatlashtirilgan tizimida autoritet fayl ma’lumotlar bazasini shakllantirish.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="article">
+          <span class="w-8 h-8 rounded-lg bg-teal/10 text-teal-dark flex items-center justify-center shrink-0 mt-0.5"><i class="fa-regular fa-file-lines"></i></span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="badge_art">Ilmiy maqola</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Ochiq elektron kutubxonalar yaratish va ulardan foydalanish: muammo va yechimlar.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="article">
+          <span class="w-8 h-8 rounded-lg bg-teal/10 text-teal-dark flex items-center justify-center shrink-0 mt-0.5"><i class="fa-regular fa-file-lines"></i></span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="badge_art">Ilmiy maqola</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Axborot-kutubxona muassasalarining yig‘ma elektron kataloglari.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="article">
+          <span class="w-8 h-8 rounded-lg bg-teal/10 text-teal-dark flex items-center justify-center shrink-0 mt-0.5"><i class="fa-regular fa-file-lines"></i></span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="badge_art">Ilmiy maqola</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Axborot-kutubxona jarayonlarini avtomatlashtirish sohasida o‘qitishning innovatsion metodlari.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="article">
+          <span class="w-8 h-8 rounded-lg bg-teal/10 text-teal-dark flex items-center justify-center shrink-0 mt-0.5"><i class="fa-regular fa-file-lines"></i></span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="badge_art">Ilmiy maqola</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Axborot-resurs markazlari xodimlarini innovatsion metodlar va modellar asosida malakasini oshirish texnologiyasi.</h4>
+          </div>
+        </div>
+
+        <!-- Conferences (5) -->
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="conference">
+          <span class="px-2.5 py-1 rounded-lg bg-navy/10 text-navy font-bold text-xs shrink-0">2010</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_conf">Xalqaro konferensiya</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Central Asia – 2010.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="conference">
+          <span class="px-2.5 py-1 rounded-lg bg-navy/10 text-navy font-bold text-xs shrink-0">2011</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_conf">Xalqaro konferensiya</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Bilimlar jamiyati sari: o‘zgarayotgan dunyoda kutubxonachilarning yangi roli, 2011.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="conference">
+          <span class="px-2.5 py-1 rounded-lg bg-navy/10 text-navy font-bold text-xs shrink-0">2013</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_conf">Xalqaro konferensiya</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Central Asia – 2013.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="conference">
+          <span class="px-2.5 py-1 rounded-lg bg-navy/10 text-navy font-bold text-xs shrink-0">2013</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_conf">Respublika konferensiyasi</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Axborot texnologiyalari va telekommunikatsiya muammolari, 2013.</h4>
+          </div>
+        </div>
+
+        <div class="pub-item p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-start gap-4" data-category="conference">
+          <span class="px-2.5 py-1 rounded-lg bg-navy/10 text-navy font-bold text-xs shrink-0">2015</span>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-teal-dark" data-i18n="badge_conf">Respublika konferensiyasi</span>
+            <h4 class="font-semibold text-navy text-sm sm:text-base mt-0.5">Malaka oshirish va qayta tayyorlash tizimini rivojlantirishning ustuvor yo‘nalishlari, 2015.</h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- Academic Profiles & DOI Links Box -->
+      <div class="p-6 sm:p-8 rounded-3xl bg-white border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-display font-bold text-navy mb-4 flex items-center gap-2">
+          <i class="fa-solid fa-link text-teal"></i>
+          <span data-i18n="profiles_title">Ilmiy profillar va bibliografik manbalar (DOI)</span>
+        </h3>
+
+        <div class="flex flex-wrap gap-3">
+          <a href="https://scholar.google.com/citations?user=_MTEup8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy text-white hover:bg-navy-light text-xs sm:text-sm font-semibold transition">
+            <i class="fa-brands fa-google-scholar text-gold"></i>
+            <span>Google Scholar Profile</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[11px] opacity-75"></i>
+          </a>
+
+          <a href="https://unilibrary.uz/literature/165402" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal text-white hover:bg-teal-dark text-xs sm:text-sm font-semibold transition">
+            <i class="fa-solid fa-book-bookmark"></i>
+            <span>UniLibrary.uz</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[11px] opacity-75"></i>
+          </a>
+
+          <a href="https://doi.org/10.25136/2409-8736.2018.1.21022" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy text-xs sm:text-sm font-mono font-medium transition">
+            <span class="text-teal-dark font-bold">DOI:</span> 10.25136/2409-8736.2018.1.21022
+          </a>
+
+          <a href="https://doi.org/10.5281/zenodo.21406069" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy text-xs sm:text-sm font-mono font-medium transition">
+            <span class="text-teal-dark font-bold">DOI:</span> 10.5281/zenodo.21406069
+          </a>
+
+          <a href="https://doi.org/10.5281/zenodo.21396038" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy text-xs sm:text-sm font-mono font-medium transition">
+            <span class="text-teal-dark font-bold">DOI:</span> 10.5281/zenodo.21396038
+          </a>
+        </div>
+
+        <p class="text-xs text-slate-500 mt-4" data-i18n="pubs_note">
+          Eslatma: To‘liq bibliografik ro‘yxat va nashrlarning PDF nusxalari elektron kutubxona bo‘limida joylashtiriladi.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. DASTURIY ISHLANMALAR (SOFTWARE & PROJECTS) -->
+  <section id="software" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal">04 · SOFTWARE & IT PROJECTS</span>
+        <h2 class="text-2xl sm:text-4xl font-display font-bold text-navy mt-1" data-i18n="soft_title">Dasturiy ishlanmalar va texnologiyalar</h2>
+        <p class="text-slate-600 mt-3 text-base" data-i18n="soft_subtitle">
+          Axborot tizimlari, dasturiy mahsulotlar, avtomatlashtirish va raqamli texnologiyalar bilan bog‘liq ilmiy-amaliy ishlanmalar.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <!-- KARMAT -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-teal transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-navy text-gold flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <h3 class="text-xl font-display font-bold text-navy">KARMAT</h3>
+            <p class="text-xs font-medium text-teal-dark mt-1 mb-4" data-i18n="karmat_sub">Korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi</p>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-teal mt-1 text-xs"></i><span data-i18n="karmat_1">Elektron kataloglashtirish</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-teal mt-1 text-xs"></i><span data-i18n="karmat_2">Axborot resurslarini boshqarish</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-teal mt-1 text-xs"></i><span data-i18n="karmat_3">Ma’lumotlar bazalarini shakllantirish</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-teal mt-1 text-xs"></i><span data-i18n="karmat_4">Tizimni joriy etish va o‘rgatish</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ARMAT & ARMAT-U -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-teal transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-teal/15 text-teal-dark flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-book-open-reader"></i>
+            </div>
+            <h3 class="text-xl font-display font-bold text-navy">ARMAT va ARMAT-U</h3>
+            <p class="text-xs font-medium text-teal-dark mt-1 mb-4" data-i18n="armat_sub">Avtomatlashtirilgan kutubxona tizimlari</p>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="armat_desc">
+              Axborot-kutubxona muassasalarining avtomatlashtirilgan tizimlari bilan ishlash, elektron kataloglashtirish va bibliografik ma’lumotlarni boshqarish.
+            </p>
+          </div>
+        </div>
+
+        <!-- Billing Systems -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-teal transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-navy/10 text-navy flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-file-invoice-dollar"></i>
+            </div>
+            <h3 class="text-xl font-display font-bold text-navy" data-i18n="billing_title">Billing tizimlari</h3>
+            <p class="text-xs font-medium text-teal-dark mt-1 mb-4">«Billing Telekom»</p>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="billing_desc">
+              Telekommunikatsiya billing tizimlari bo‘yicha tahlil, texnik hujjatlashtirish, testlash va foydalanuvchi yo‘riqnomalarini ishlab chiqish tajribasi.
+            </p>
+          </div>
+        </div>
+
+        <!-- E-SUD -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-teal transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-gold/20 text-navy flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-gavel"></i>
+            </div>
+            <h3 class="text-xl font-display font-bold text-navy">E-SUD</h3>
+            <p class="text-xs font-medium text-teal-dark mt-1 mb-4" data-i18n="esud_sub">Milliy elektron sudlov axborot tizimi</p>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="esud_desc">
+              Milliy elektron sudlov axborot tizimi bo‘yicha foydalanuvchi imkoniyatlari va tizimdan foydalanish masalalariga oid nashrlar.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Software Certificate & Zenodo DOI Banner -->
+      <div class="p-6 sm:p-8 rounded-3xl gold-gradient-border shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-gold/20 text-navy flex items-center justify-center text-2xl shrink-0">
+            <i class="fa-solid fa-certificate text-gold"></i>
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-teal-dark" data-i18n="cert_soft_badge">Rasmiy ro‘yxatdan o‘tgan dasturiy mahsulot</span>
+            <h3 class="text-xl font-display font-bold text-navy mt-0.5">Dasturiy mahsulot guvohnomasi: DGU № 05707</h3>
+            <p class="text-sm text-slate-600 mt-1" data-i18n="cert_soft_desc">Tegishli hujjatlar va dasturiy mahsulot materiallari elektron arxivda joylashtiriladi.</p>
+          </div>
+        </div>
+        <a href="https://doi.org/10.5281/zenodo.21396038" target="_blank" rel="noopener noreferrer" class="shrink-0 px-5 py-3 rounded-xl bg-navy hover:bg-navy-light text-white text-xs sm:text-sm font-mono font-semibold transition flex items-center gap-2">
+          <span>DOI: 10.5281/zenodo.21396038</span>
+          <i class="fa-solid fa-arrow-up-right-from-square text-gold"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. AI RESEARCH LAB -->
+  <section id="ai-lab" class="py-16 md:py-24 hero-pattern text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-12">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal/20 border border-teal/40 text-teal-light text-xs font-bold uppercase tracking-wider mb-3">
+            <span class="w-2 h-2 rounded-full bg-teal-light animate-ping"></span>
+            <span>05 · AI RESEARCH LAB · RESEARCH IN PROGRESS</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-display font-bold text-white">Autonomous Artificial Intelligence Agents</h2>
+          <p class="text-lg text-gold font-medium mt-1" data-i18n="ai_subtitle">Mustaqil qaror qabul qiluvchi sun’iy intellekt agentlari arxitekturasi</p>
+          <p class="text-slate-300 mt-4 text-sm sm:text-base leading-relaxed" data-i18n="ai_desc">
+            Hozirgi ilmiy-tadqiqot faoliyatining asosiy yo‘nalishlaridan biri axborot tizimlarida mustaqil faoliyat yurituvchi, o‘z qarorlarini tekshiruvchi, xatolarni aniqlovchi hamda ularni xavfsiz tarzda tuzatishga yo‘naltirilgan sun’iy intellekt agentlari arxitekturasini ishlab chiqishdan iborat.
+          </p>
+        </div>
+
+        <div class="glass-card p-5 rounded-2xl max-w-sm">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold mb-1.5" data-i18n="ai_goal_title">Tadqiqot maqsadi</h4>
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed" data-i18n="ai_goal_desc">
+            Axborot tizimlarida ishlaydigan intellektual agentlarning qaror qabul qilish, o‘z faoliyatini nazorat qilish va natijalarni tekshirish mexanizmlarini tadqiq etish.
+          </p>
+        </div>
+      </div>
+
+      <!-- 5 Core AI Architecture Pillars -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-10">
+        <div class="glass-card p-5 rounded-2xl hover:border-teal transition">
+          <div class="w-10 h-10 rounded-xl bg-teal/20 text-teal-light flex items-center justify-center text-lg mb-4">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <span class="text-xs font-mono text-gold">01</span>
+          <h3 class="font-display font-bold text-white text-base mt-1">Autonomous Decision Making</h3>
+          <p class="text-xs text-slate-300 mt-2" data-i18n="ai_p1">Mustaqil qaror qabul qilish</p>
+        </div>
+
+        <div class="glass-card p-5 rounded-2xl hover:border-teal transition">
+          <div class="w-10 h-10 rounded-xl bg-teal/20 text-teal-light flex items-center justify-center text-lg mb-4">
+            <i class="fa-solid fa-check-double"></i>
+          </div>
+          <span class="text-xs font-mono text-gold">02</span>
+          <h3 class="font-display font-bold text-white text-base mt-1">Self-Verification</h3>
+          <p class="text-xs text-slate-300 mt-2" data-i18n="ai_p2">Qarorlarni o‘z-o‘zidan tekshirish</p>
+        </div>
+
+        <div class="glass-card p-5 rounded-2xl hover:border-teal transition">
+          <div class="w-10 h-10 rounded-xl bg-teal/20 text-teal-light flex items-center justify-center text-lg mb-4">
+            <i class="fa-solid fa-bug-slash"></i>
+          </div>
+          <span class="text-xs font-mono text-gold">03</span>
+          <h3 class="font-display font-bold text-white text-base mt-1">Error Detection</h3>
+          <p class="text-xs text-slate-300 mt-2" data-i18n="ai_p3">Xatolarni aniqlash va tahlil qilish</p>
+        </div>
+
+        <div class="glass-card p-5 rounded-2xl hover:border-teal transition">
+          <div class="w-10 h-10 rounded-xl bg-teal/20 text-teal-light flex items-center justify-center text-lg mb-4">
+            <i class="fa-solid fa-shield-heart"></i>
+          </div>
+          <span class="text-xs font-mono text-gold">04</span>
+          <h3 class="font-display font-bold text-white text-base mt-1">Safe Correction</h3>
+          <p class="text-xs text-slate-300 mt-2" data-i18n="ai_p4">Xavfsiz tuzatish mexanizmlari</p>
+        </div>
+
+        <div class="glass-card p-5 rounded-2xl hover:border-teal transition sm:col-span-2 lg:col-span-1">
+          <div class="w-10 h-10 rounded-xl bg-teal/20 text-teal-light flex items-center justify-center text-lg mb-4">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <span class="text-xs font-mono text-gold">05</span>
+          <h3 class="font-display font-bold text-white text-base mt-1">Intelligent Monitoring</h3>
+          <p class="text-xs text-slate-300 mt-2" data-i18n="ai_p5">Intellektual monitoring</p>
+        </div>
+      </div>
+
+      <!-- Expected Result Footer -->
+      <div class="glass-card p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-l-4 border-l-gold">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-gold" data-i18n="ai_res_title">Kutilayotgan ilmiy natija</span>
+          <p class="text-sm sm:text-base text-white mt-1" data-i18n="ai_res_desc">
+            Axborot tizimlarida ishonchlilik, nazorat qilinuvchanlik va xavfsizlikni ta’minlashga xizmat qiluvchi agentlar arxitekturasini ishlab chiqish.
+          </p>
+        </div>
+        <span class="shrink-0 px-3.5 py-1.5 rounded-full bg-gold/20 text-gold text-xs font-semibold">Research in Progress</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. MUKOFOTLAR (AWARDS & RECOGNITION) -->
+  <section id="awards" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal">06 · AWARDS & RECOGNITION</span>
+        <h2 class="text-2xl sm:text-4xl font-display font-bold text-navy mt-1" data-i18n="awards_title">Mukofotlar va e’tiroflar</h2>
+      </div>
+
+      <!-- Featured State Scholarship Card -->
+      <div class="mb-10 p-6 sm:p-8 rounded-3xl gold-gradient-border shadow-md bg-gradient-to-br from-amber-50/60 via-white to-slate-50">
+        <div class="flex flex-col md:flex-row items-start md:items-center gap-6">
+          <div class="w-16 h-16 rounded-2xl bg-gold text-navy flex items-center justify-center text-3xl shrink-0 shadow-md">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold/25 text-navy text-xs font-bold uppercase tracking-wider mb-2" data-i18n="award_main_badge">Asosiy yutuq · Davlat stipendiyasi</span>
+            <h3 class="text-xl sm:text-2xl font-display font-bold text-navy" data-i18n="award_main_title">Alisher Navoiy nomidagi davlat stipendiyasi laureati</h3>
+            <p class="text-slate-600 text-sm sm:text-base mt-1.5" data-i18n="award_main_desc">
+              O‘zbekiston Respublikasi Oliy va o‘rta maxsus ta’lim vazirligining 2009-yil 4-noyabrdagi 387-sonli buyrug‘iga muvofiq davlat stipendiyasi bilan taqdirlangan.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- Professional Certificates -->
+        <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-200">
+          <h3 class="text-lg font-display font-bold text-navy mb-5 flex items-center gap-2">
+            <i class="fa-solid fa-certificate text-teal"></i>
+            <span data-i18n="certs_title">Professional sertifikatlar</span>
+          </h3>
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-white border border-slate-200/80 flex items-start gap-3.5">
+              <span class="px-2.5 py-1 rounded-lg bg-teal/10 text-teal-dark font-bold text-xs shrink-0">2011</span>
+              <p class="text-sm text-slate-700 leading-relaxed" data-i18n="cert_1">
+                Alisher Navoiy nomidagi O‘zbekiston Milliy kutubxonasi huzuridagi Respublika yig‘ma elektron katalog markazining avtomatlashtirilgan axborot-kutubxona tizimini o‘rganish bo‘yicha sertifikati.
+              </p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-slate-200/80 flex items-start gap-3.5">
+              <span class="px-2.5 py-1 rounded-lg bg-teal/10 text-teal-dark font-bold text-xs shrink-0">2012</span>
+              <p class="text-sm text-slate-700 leading-relaxed" data-i18n="cert_2">
+                Gyote instituti Toshkent vakolatxonasi va O‘zbekiston Milliy kutubxonasi hamkorligidagi xalqaro o‘quv mashg‘uloti sertifikati.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Achievements -->
+        <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-200">
+          <h3 class="text-lg font-display font-bold text-navy mb-5 flex items-center gap-2">
+            <i class="fa-solid fa-medal text-gold"></i>
+            <span data-i18n="other_awards_title">Boshqa yutuqlar va diplomlar</span>
+          </h3>
+          <ul class="space-y-3 text-sm text-slate-700">
+            <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200/70">
+              <span class="font-bold text-navy shrink-0">2009</span>
+              <span data-i18n="ach_1">«Toshkent — 2200 yoshda» ilmiy ishlar ko‘rik-tanlovida birinchi o‘rin.</span>
+            </li>
+            <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200/70">
+              <span class="font-bold text-navy shrink-0">2009</span>
+              <span data-i18n="ach_2">«Qomusimiz — nomusimiz» insholar tanlovida birinchi o‘rin.</span>
+            </li>
+            <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200/70">
+              <span class="font-bold text-navy shrink-0">2009</span>
+              <span data-i18n="ach_3">Talabalar konferensiyasidagi faol ishtiroki uchun faxriy yorliq.</span>
+            </li>
+            <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200/70">
+              <span class="font-bold text-navy shrink-0">2008</span>
+              <span data-i18n="ach_4">Ijodiy faoliyati uchun Abdulla Qodiriy nomidagi Toshkent davlat madaniyat institutining maqtov yorlig‘i.</span>
+            </li>
+            <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200/70">
+              <span class="font-bold text-navy shrink-0">2001</span>
+              <span data-i18n="ach_5">«Milliy mafkura — xalqimizni birlashtiruvchi kuch-qanot» respublika ko‘rik-tanlovida rag‘batlantiruvchi o‘rin.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. BOG'LANISH (CONTACT) & FOOTER -->
+  <section id="contact" class="py-16 md:py-24 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10">
+        <!-- Contact Information -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-teal">07 · CONTACT</span>
+            <h2 class="text-2xl sm:text-4xl font-display font-bold text-navy mt-1" data-i18n="contact_title">Bog‘lanish</h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base" data-i18n="contact_subtitle">
+              Ilmiy hamkorlik, qo‘shma tadqiqotlar, axborot tizimlari va sun’iy intellekt loyihalari bo‘yicha murojaat uchun.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 flex items-center gap-4">
+              <div class="w-11 h-11 rounded-xl bg-navy/5 text-navy flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <span class="text-xs text-slate-400 uppercase font-bold" data-i18n="loc_label">Manzil</span>
+                <p class="text-sm font-semibold text-navy" data-i18n="loc_val">Toshkent shahri, O‘zbekiston</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 flex items-center gap-4">
+              <div class="w-11 h-11 rounded-xl bg-teal/10 text-teal-dark flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+              <div>
+                <span class="text-xs text-slate-400 uppercase font-bold" data-i18n="dept_label">Kafedra</span>
+                <p class="text-sm font-semibold text-navy" data-i18n="dept_val">«Axborot texnologiyalari» kafedrasi, Katta o‘qituvchi</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a href="https://scholar.google.com/citations?user=_MTEup8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[160px] p-3.5 rounded-2xl bg-navy text-white hover:bg-navy-light text-center text-sm font-semibold transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-google-scholar text-gold"></i>
+                <span>Google Scholar</span>
+              </a>
+              <a href="https://unilibrary.uz/literature/165402" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[160px] p-3.5 rounded-2xl bg-teal text-white hover:bg-teal-dark text-center text-sm font-semibold transition flex items-center justify-center gap-2">
+                <i class="fa-solid fa-book"></i>
+                <span>UniLibrary</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Academic Collaboration Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <h3 class="text-xl font-display font-bold text-navy mb-2" data-i18n="form_title">Ilmiy hamkorlik uchun xabar yuborish</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mb-6" data-i18n="form_desc">Savol yoki takliflaringizni qoldiring.</p>
+
+            <form id="contact-form" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5" data-i18n="form_name">Ism va familiyangiz</label>
+                  <input type="text" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-teal focus:bg-white focus:outline-none text-sm transition" placeholder="Azizbek Karimov" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5" data-i18n="form_email">Elektron pochta</label>
+                  <input type="email" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-teal focus:bg-white focus:outline-none text-sm transition" placeholder="researcher@university.uz" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5" data-i18n="form_subject">Mavzu</label>
+                <input type="text" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-teal focus:bg-white focus:outline-none text-sm transition" placeholder="Ilmiy hamkorlik / Maqola / AI Research" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-navy uppercase tracking-wider mb-1.5" data-i18n="form_msg">Xabar matni</label>
+                <textarea rows="4" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-teal focus:bg-white focus:outline-none text-sm transition"></textarea>
+              </div>
+
+              <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-navy hover:bg-teal text-white font-semibold text-sm transition shadow-md flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span data-i18n="form_submit">Xabarni yuborish</span>
+              </button>
+            </form>
+
+            <!-- Custom Message Box (No alert()) -->
+            <div id="form-feedback" class="hidden mt-4 p-4 rounded-xl bg-teal/10 border border-teal/30 text-teal-dark text-sm font-medium flex items-center gap-2.5">
+              <i class="fa-solid fa-circle-check text-lg"></i>
+              <span data-i18n="form_success">Xabaringiz muvaffaqiyatli qabul qilindi! Tez orada javob beramiz.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-dark text-slate-400 py-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="flex items-center gap-2.5">
+        <span class="font-display font-bold text-white">HILOLA ISLOMOVA</span>
+        <span>·</span>
+        <span>Academic Portfolio</span>
+      </div>
+      <p data-i18n="footer_copy">© 2026 Hilola Eshxonovna Islomova. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts: Multi-language (UZ | EN | RU), Publication Filters, Mobile Menu, Form Handling -->
+  <script>
+    const translations = {
+      uz: {
+        nav_subtitle: "Academic Portfolio",
+        nav_home: "Bosh sahifa",
+        nav_bio: "Tarjimai hol",
+        nav_research: "Ilmiy faoliyat",
+        nav_pubs: "Ilmiy nashrlar",
+        nav_software: "Dasturiy ishlanmalar",
+        nav_ai: "AI Research Lab",
+        nav_awards: "Mukofotlar",
+        nav_contact: "Bog‘lanish",
+        hero_motto_short: "Ilm-fan. Texnologiya. Innovatsiya.",
+        hero_desc: "Axborot texnologiyalari, elektron kutubxonalar, avtomatlashtirilgan axborot tizimlari va sun’iy intellekt yo‘nalishlarida ilmiy hamda amaliy faoliyat olib boruvchi tadqiqotchi.",
+        btn_publications: "Ilmiy nashrlar (177+)",
+        metrics_title: "Ilmiy faoliyat raqamlarda",
+        metric_1: "O‘quv-uslubiy qo‘llanma va monografiya",
+        metric_2: "Ilmiy maqola, tezis va konferensiya ma’ruzalari",
+        metric_3: "Dasturiy ta’minot uchun davlat guvohnomasi",
+        metric_4_title: "Laureat",
+        metric_4: "Alisher Navoiy nomidagi davlat stipendiyasi",
+        hero_focus_label: "Tadqiqot yo‘nalishlari:",
+        about_badge: "Akademik profil",
+        about_title: "Men haqimda",
+        about_p1: "Hilola Eshxonovna Islomova — axborotlashtirish, axborot-kutubxona tizimlari, dasturiy ta’minot va raqamli texnologiyalar yo‘nalishlarida ilmiy-pedagogik hamda amaliy faoliyat olib boruvchi mutaxassis.",
+        about_p2: "U korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi (KARMAT) ishlab chiquvchilaridan biri hisoblanadi. Elektron kutubxonalar yaratish, axborot resurslarini integratsiyalash, ma’lumotlar bazalarini shakllantirish va axborot tizimlarini joriy etish bo‘yicha ilmiy va amaliy tajribaga ega.",
+        about_p3: "Professional faoliyati davomida pedagog, mustaqil tadqiqotchi, tizim tahlilchisi, dasturiy ta’minot testlovchisi va Frontend Developer sifatida faoliyat yuritgan.",
+        about_p4: "Hozirgi ilmiy izlanishlari mustaqil qaror qabul qilish, o‘z faoliyatini tekshirish, xatolarni aniqlash va xavfsiz tuzatish imkoniyatiga ega sun’iy intellekt agentlari arxitekturasini ishlab chiqishga qaratilgan.",
+        motto_title: "Ilmiy shior",
+        motto_text: "«Bilimlarni raqamlashtirish, texnologiyalarni takomillashtirish va innovatsion yechimlar yaratish orqali axborotlashgan jamiyat rivojiga hissa qo‘shish.»",
+        directions_badge: "Ilmiy ustuvorliklar",
+        directions_title: "Asosiy tadqiqot yo‘nalishlari",
+        dir_1: "Axborot-kutubxona tizimlarini avtomatlashtirish",
+        dir_2: "Elektron kutubxonalar va raqamli axborot resurslari",
+        dir_3: "Bibliografik va autoritet ma’lumotlar bazalari",
+        dir_4: "Axborot xavfsizligi va ma’lumotlar bazalarini boshqarish",
+        dir_5: "Dasturiy ta’minotni ishlab chiqish va testlash",
+        dir_6: "Sun’iy intellekt va avtonom AI agentlari arxitekturasi",
+        bio_title: "Tarjimai hol",
+        bio_birth: "Hilola Eshxonovna Islomova 1987-yil 14-aprelda Samarqand viloyati, Paxtachi tumani, Urg‘uch mahallasida tavallud topgan.",
+        bio_current_badge: "Hozirgi professional faoliyati",
+        bio_current_role: "Oliy ta’lim tizimi kadrlarini qayta tayyorlash va malakasini oshirish instituti «Axborot texnologiyalari» kafedrasi katta o‘qituvchisi hamda axborotlashtirish sohasida mustaqil tadqiqotchi.",
+        bio_edu_title: "Ta’lim",
+        edu_1_title: "Magistratura",
+        edu_1_desc: "Abdulla Qodiriy nomidagi Toshkent davlat madaniyat instituti",
+        edu_2_title: "Bakalavriat",
+        edu_2_desc: "Abdulla Qodiriy nomidagi Toshkent davlat madaniyat instituti",
+        edu_3_title: "Akademik litsey",
+        edu_3_desc: "O‘zbekiston Milliy universiteti qoshidagi S.H. Sirojiddinov nomidagi akademik litsey",
+        skills_title: "Kasbiy kompetensiyalar",
+        skill_1: "Axborot tizimlarini tahlil qilish",
+        skill_2: "Ma’lumotlar bazalarini shakllantirish",
+        skill_3: "Billing va CRM tizimlari",
+        skill_4: "Dasturiy ta’minotni testlash",
+        skill_5: "Frontend dasturlash",
+        skill_6: "Elektron kutubxona platformalarini yaratish",
+        skill_7: "Sun’iy intellekt agentlari arxitekturasi",
+        bio_exp_title: "Professional faoliyat",
+        exp_1_role: "Dasturiy ta’minotlarni ishlab chiqish bo‘limining oliy toifali muhandisi",
+        exp_1_org: "«O‘zbektelekom» AK «Billing Telekom» filiali",
+        exp_2_role: "Axborot-resurs markazi bo‘lim boshlig‘i",
+        exp_2_org: "O‘zbekiston davlat jahon tillari universiteti (O‘zDJTU)",
+        exp_3_role: "Katta o‘qituvchi",
+        exp_3_org: "O‘rta maxsus, kasb-hunar ta’limi tizimi kadrlarining malakasini oshirish va qayta tayyorlash instituti",
+        exp_4_role: "Katta o‘qituvchi",
+        exp_4_org: "Muhammad al-Xorazmiy nomidagi Toshkent axborot texnologiyalari universiteti (TATU) huzuridagi malaka oshirish tarmog‘i",
+        res_title: "Ilmiy faoliyat va loyihalar",
+        res_subtitle: "Hilola Islomovaning ilmiy faoliyati axborot-kutubxona tizimlarini avtomatlashtirish, elektron kutubxonalar, ma’lumotlar bazalari, axborot xavfsizligi va raqamli texnologiyalarni rivojlantirish masalalariga bag‘ishlangan.",
+        proj_1_title: "Axborot-kutubxona tarmoqlarining axborot xavfsizligi",
+        proj_1_desc: "Axborot-kutubxona tarmoqlarining axborot xavfsizligini ta’minlashga qaratilgan ilmiy-tadqiqot loyihasi doirasida ishtirok etgan.",
+        proj_2_title: "Virtual korporativ kutubxona tizimi",
+        proj_2_desc: "O‘zbekiston Respublikasi Fanlar akademiyasining Asosiy kutubxonasi va ilmiy-tadqiqot institutlari kutubxonalari axborot resurslarini integratsiyalash loyihasida kichik ilmiy xodim sifatida faoliyat yuritgan.",
+        proj_3_title: "Elektron kutubxonalar axborot tarmog‘i",
+        proj_3_desc: "O‘rta maxsus va kasb-hunar ta’limi muassasalari axborot-resurs markazlari uchun yagona korporativ elektron kutubxona tizimini shakllantirish ishlarida qatnashgan.",
+        proj_4_title: "Avtoritet yozuvlari elektron ma’lumotlar bazasi",
+        proj_4_desc: "O‘zbekistonlik atoqli shaxslarning biografik ma’lumotlarini tizimlashtirish va elektron ma’lumotlar bazasini yaratish bo‘yicha tadqiqotlarda ishtirok etgan.",
+        proj_5_title: "O‘zbekistonda qonun ustuvorligi yo‘lida hamkorlik",
+        proj_5_desc: "O‘zbekiston Respublikasi Oliy sudi, USAID va BMT Taraqqiyot Dasturi (UNDP) hamkorligidagi xalqaro loyihada ishtirok etgan.",
+        thesis_badge: "Magistrlik tadqiqoti",
+        thesis_title: "Alisher Navoiy asarlarining elektron katalogi va to‘liq matnli ma’lumotlar bazasini yaratish",
+        thesis_desc: "Tadqiqotda Alisher Navoiy adabiy merosini raqamlashtirish, elektron kutubxona platformasini ishlab chiqish, ma’lumotlarni tizimlashtirish va elektron qidiruv mexanizmlarini takomillashtirish masalalari o‘rganilgan.",
+        pubs_title: "Ilmiy nashrlar",
+        pubs_subtitle: "24 ta o‘quv-uslubiy qo‘llanma va monografiya, 177 ta ilmiy maqola, tezis va xalqaro konferensiya ma’ruzalari.",
+        tab_all: "Barchasi (17)",
+        tab_mono: "Monografiya va qo‘llanmalar (6)",
+        tab_art: "Ilmiy maqolalar (6)",
+        tab_conf: "Konferensiyalar (5)",
+        badge_mono: "Monografiya / Qo‘llanma",
+        badge_art: "Ilmiy maqola",
+        badge_conf: "Konferensiya",
+        profiles_title: "Ilmiy profillar va bibliografik manbalar (DOI)",
+        pubs_note: "Eslatma: To‘liq bibliografik ro‘yxat va nashrlarning PDF nusxalari elektron kutubxona bo‘limida joylashtiriladi.",
+        soft_title: "Dasturiy ishlanmalar va texnologiyalar",
+        soft_subtitle: "Axborot tizimlari, dasturiy mahsulotlar, avtomatlashtirish va raqamli texnologiyalar bilan bog‘liq ilmiy-amaliy ishlanmalar.",
+        karmat_sub: "Korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi",
+        karmat_1: "Elektron kataloglashtirish",
+        karmat_2: "Axborot resurslarini boshqarish",
+        karmat_3: "Ma’lumotlar bazalarini shakllantirish",
+        karmat_4: "Tizimni joriy etish va o‘rgatish",
+        armat_sub: "Avtomatlashtirilgan kutubxona tizimlari",
+        armat_desc: "Axborot-kutubxona muassasalarining avtomatlashtirilgan tizimlari bilan ishlash, elektron kataloglashtirish va bibliografik ma’lumotlarni boshqarish.",
+        billing_title: "Billing tizimlari",
+        billing_desc: "Telekommunikatsiya billing tizimlari bo‘yicha tahlil, texnik hujjatlashtirish, testlash va foydalanuvchi yo‘riqnomalarini ishlab chiqish tajribasi.",
+        esud_sub: "Milliy elektron sudlov axborot tizimi",
+        esud_desc: "Milliy elektron sudlov axborot tizimi bo‘yicha foydalanuvchi imkoniyatlari va tizimdan foydalanish masalalariga oid nashrlar.",
+        cert_soft_badge: "Rasmiy ro‘yxatdan o‘tgan dasturiy mahsulot",
+        cert_soft_desc: "Tegishli hujjatlar va dasturiy mahsulot materiallari elektron arxivda joylashtiriladi.",
+        ai_subtitle: "Mustaqil qaror qabul qiluvchi sun’iy intellekt agentlari arxitekturasi",
+        ai_desc: "Hozirgi ilmiy-tadqiqot faoliyatining asosiy yo‘nalishlaridan biri axborot tizimlarida mustaqil faoliyat yurituvchi, o‘z qarorlarini tekshiruvchi, xatolarni aniqlovchi hamda ularni xavfsiz tarzda tuzatishga yo‘naltirilgan sun’iy intellekt agentlari arxitekturasini ishlab chiqishdan iborat.",
+        ai_goal_title: "Tadqiqot maqsadi",
+        ai_goal_desc: "Axborot tizimlarida ishlaydigan intellektual agentlarning qaror qabul qilish, o‘z faoliyatini nazorat qilish va natijalarni tekshirish mexanizmlarini tadqiq etish.",
+        ai_p1: "Mustaqil qaror qabul qilish",
+        ai_p2: "Qarorlarni o‘z-o‘zidan tekshirish",
+        ai_p3: "Xatolarni aniqlash va tahlil qilish",
+        ai_p4: "Xavfsiz tuzatish mexanizmlari",
+        ai_p5: "Intellektual monitoring",
+        ai_res_title: "Kutilayotgan ilmiy natija",
+        ai_res_desc: "Axborot tizimlarida ishonchlilik, nazorat qilinuvchanlik va xavfsizlikni ta’minlashga xizmat qiluvchi agentlar arxitekturasini ishlab chiqish.",
+        awards_title: "Mukofotlar va e’tiroflar",
+        award_main_badge: "Asosiy yutuq · Davlat stipendiyasi",
+        award_main_title: "Alisher Navoiy nomidagi davlat stipendiyasi laureati",
+        award_main_desc: "O‘zbekiston Respublikasi Oliy va o‘rta maxsus ta’lim vazirligining 2009-yil 4-noyabrdagi 387-sonli buyrug‘iga muvofiq davlat stipendiyasi bilan taqdirlangan.",
+        certs_title: "Professional sertifikatlar",
+        cert_1: "Alisher Navoiy nomidagi O‘zbekiston Milliy kutubxonasi huzuridagi Respublika yig‘ma elektron katalog markazining avtomatlashtirilgan axborot-kutubxona tizimini o‘rganish bo‘yicha sertifikati.",
+        cert_2: "Gyote instituti Toshkent vakolatxonasi va O‘zbekiston Milliy kutubxonasi hamkorligidagi xalqaro o‘quv mashg‘uloti sertifikati.",
+        other_awards_title: "Boshqa yutuqlar va diplomlar",
+        ach_1: "«Toshkent — 2200 yoshda» ilmiy ishlar ko‘rik-tanlovida birinchi o‘rin.",
+        ach_2: "«Qomusimiz — nomusimiz» insholar tanlovida birinchi o‘rin.",
+        ach_3: "Talabalar konferensiyasidagi faol ishtiroki uchun faxriy yorliq.",
+        ach_4: "Ijodiy faoliyati uchun Abdulla Qodiriy nomidagi Toshkent davlat madaniyat institutining maqtov yorlig‘i.",
+        ach_5: "«Milliy mafkura — xalqimizni birlashtiruvchi kuch-qanot» respublika ko‘rik-tanlovida rag‘batlantiruvchi o‘rin.",
+        contact_title: "Bog‘lanish",
+        contact_subtitle: "Ilmiy hamkorlik, qo‘shma tadqiqotlar, axborot tizimlari va sun’iy intellekt loyihalari bo‘yicha murojaat uchun.",
+        loc_label: "Manzil",
+        loc_val: "Toshkent shahri, O‘zbekiston",
+        dept_label: "Kafedra",
+        dept_val: "«Axborot texnologiyalari» kafedrasi, Katta o‘qituvchi",
+        form_title: "Ilmiy hamkorlik uchun xabar yuborish",
+        form_desc: "Savol yoki takliflaringizni qoldiring.",
+        form_name: "Ism va familiyangiz",
+        form_email: "Elektron pochta",
+        form_subject: "Mavzu",
+        form_msg: "Xabar matni",
+        form_submit: "Xabarni yuborish",
+        form_success: "Xabaringiz muvaffaqiyatli qabul qilindi! Tez orada javob beramiz.",
+        footer_copy: "© 2026 Hilola Eshxonovna Islomova. Barcha huquqlar himoyalangan."
+      },
+      en: {
+        nav_subtitle: "Academic Portfolio",
+        nav_home: "Home",
+        nav_bio: "Biography",
+        nav_research: "Research",
+        nav_pubs: "Publications",
+        nav_software: "Software",
+        nav_ai: "AI Research Lab",
+        nav_awards: "Awards",
+        nav_contact: "Contact",
+        hero_motto_short: "Science. Technology. Innovation.",
+        hero_desc: "Researcher conducting scientific and practical work in information technologies, digital libraries, automated information systems, and artificial intelligence.",
+        btn_publications: "Publications (177+)",
+        metrics_title: "Scientific Impact in Numbers",
+        metric_1: "Textbooks, manuals, and monographs",
+        metric_2: "Scientific articles, theses, and conference papers",
+        metric_3: "State software registration certificate",
+        metric_4_title: "Laureate",
+        metric_4: "Alisher Navoi State Scholarship",
+        hero_focus_label: "Research Focus:",
+        about_badge: "Academic Profile",
+        about_title: "About Me",
+        about_p1: "Hilola Eshxonovna Islomova is a specialist conducting scientific, pedagogical, and practical activities in informatization, library-information systems, software engineering, and digital technologies.",
+        about_p2: "She is one of the developers of the Automated System of Corporate Information Resource Centers (KARMAT). She possesses extensive academic and practical experience in building digital libraries, integrating information resources, designing databases, and deploying enterprise information systems.",
+        about_p3: "Throughout her professional career, she has worked as a university lecturer, independent researcher, systems analyst, software QA tester, and Frontend Developer.",
+        about_p4: "Her current scientific research focuses on designing the architecture of Autonomous Artificial Intelligence Agents capable of independent decision-making, self-verification, error detection, and safe correction.",
+        motto_title: "Scientific Motto",
+        motto_text: "«Contributing to the development of an informed society through the digitization of knowledge, advancement of technologies, and creation of innovative solutions.»",
+        directions_badge: "Research Priorities",
+        directions_title: "Core Research Directions",
+        dir_1: "Automation of library and information systems",
+        dir_2: "Digital libraries and electronic information resources",
+        dir_3: "Bibliographic and authority databases",
+        dir_4: "Information security and database management",
+        dir_5: "Software development and quality assurance testing",
+        dir_6: "Artificial intelligence and autonomous AI agent architecture",
+        bio_title: "Biography",
+        bio_birth: "Hilola Eshxonovna Islomova was born on April 14, 1987, in Urguch neighborhood, Pakhtachi district, Samarkand region, Uzbekistan.",
+        bio_current_badge: "Current Academic Position",
+        bio_current_role: "Senior Lecturer at the Department of Information Technologies, Institute for Retraining and Advanced Training of Higher Education Personnel, and Independent Researcher in Informatization.",
+        bio_edu_title: "Education",
+        edu_1_title: "Master's Degree",
+        edu_1_desc: "Tashkent State Institute of Culture named after Abdulla Qodiriy",
+        edu_2_title: "Bachelor's Degree",
+        edu_2_desc: "Tashkent State Institute of Culture named after Abdulla Qodiriy",
+        edu_3_title: "Academic Lyceum",
+        edu_3_desc: "Academic Lyceum named after S.H. Sirojiddinov under the National University of Uzbekistan",
+        skills_title: "Professional Competencies",
+        skill_1: "Information Systems Analysis",
+        skill_2: "Database Architecture & Design",
+        skill_3: "Billing & CRM Systems",
+        skill_4: "Software Testing & QA",
+        skill_5: "Frontend Development",
+        skill_6: "Digital Library Platforms",
+        skill_7: "AI Agent Architecture",
+        bio_exp_title: "Professional Experience",
+        exp_1_role: "Senior Category Software Engineer, Software Development Department",
+        exp_1_org: "«Billing Telekom» Branch of JSC «Uzbektelecom»",
+        exp_2_role: "Head of Department, Information Resource Center",
+        exp_2_org: "Uzbekistan State World Languages University (UzSWLU)",
+        exp_3_role: "Senior Lecturer",
+        exp_3_org: "Institute for Advanced Training and Retraining of Secondary Specialized and Vocational Education Personnel",
+        exp_4_role: "Senior Lecturer",
+        exp_4_org: "Advanced Training Network under Tashkent University of Information Technologies (TUIT)",
+        res_title: "Research Activities & Projects",
+        res_subtitle: "Hilola Islomova's research focuses on automating library-information systems, digital libraries, databases, information security, and digital transformation.",
+        proj_1_title: "Information Security of Library-Information Networks",
+        proj_1_desc: "Participated in a research project dedicated to ensuring information security across distributed library and information networks.",
+        proj_2_title: "Virtual Corporate Library System",
+        proj_2_desc: "Worked as a Junior Researcher on integrating information resources of the Fundamental Library of the Academy of Sciences of Uzbekistan and research institutes.",
+        proj_3_title: "Digital Libraries Information Network",
+        proj_3_desc: "Contributed to establishing a unified corporate digital library system for information resource centers of vocational and specialized educational institutions.",
+        proj_4_title: "Electronic Database of Authority Records",
+        proj_4_desc: "Participated in research systematizing biographical data of prominent figures of Uzbekistan and creating a national authority database.",
+        proj_5_title: "Rule of Law Partnership in Uzbekistan",
+        proj_5_desc: "Participated in a joint international project of the Supreme Court of the Republic of Uzbekistan, USAID, and the United Nations Development Programme (UNDP).",
+        thesis_badge: "Master's Thesis",
+        thesis_title: "Creation of an Electronic Catalog and Full-Text Database of Alisher Navoi's Works",
+        thesis_desc: "The study explored digitizing Alisher Navoi's literary heritage, developing a digital library platform, structuring metadata, and enhancing electronic search mechanisms.",
+        pubs_title: "Scientific Publications",
+        pubs_subtitle: "24 textbooks, manuals, and monographs; 177 scientific articles, theses, and international conference proceedings.",
+        tab_all: "All (17)",
+        tab_mono: "Monographs & Manuals (6)",
+        tab_art: "Articles (6)",
+        tab_conf: "Conferences (5)",
+        badge_mono: "Monograph / Manual",
+        badge_art: "Scientific Article",
+        badge_conf: "Conference",
+        profiles_title: "Academic Profiles & Bibliographic Identifiers (DOI)",
+        pubs_note: "Note: The complete bibliographic index and PDF copies of publications are available in the digital library repository.",
+        soft_title: "Software Development & IT Projects",
+        soft_subtitle: "Scientific and practical developments in enterprise information systems, software products, automation, and digital technologies.",
+        karmat_sub: "Automated System of Corporate Information Resource Centers",
+        karmat_1: "Electronic cataloging",
+        karmat_2: "Information resource management",
+        karmat_3: "Database architecture & formation",
+        karmat_4: "System deployment & user training",
+        armat_sub: "Automated Library Systems",
+        armat_desc: "Implementation of automated library-information systems, electronic cataloging, and bibliographic metadata management.",
+        billing_title: "Billing Systems",
+        billing_desc: "System analysis, technical documentation, QA testing, and user manual authoring for telecommunications billing systems.",
+        esud_sub: "National Electronic Judicial Information System",
+        esud_desc: "Publications and research on user capabilities and operational workflows within the National E-Justice Information System.",
+        cert_soft_badge: "Registered Software Product",
+        cert_soft_desc: "Official documentation and software artifacts are archived in the digital repository.",
+        ai_subtitle: "Architecture of Autonomous Decision-Making Artificial Intelligence Agents",
+        ai_desc: "A core pillar of current research focuses on designing autonomous AI agent architectures operating within information systems—capable of independent decision-making, self-verification, error detection, and safe self-correction.",
+        ai_goal_title: "Research Objective",
+        ai_goal_desc: "Investigating decision-making, self-supervision, and output verification mechanisms for intelligent agents operating in complex information systems.",
+        ai_p1: "Independent decision-making mechanisms",
+        ai_p2: "Self-checking and output validation",
+        ai_p3: "Automated error detection & diagnostics",
+        ai_p4: "Safe fault-recovery & correction protocols",
+        ai_p5: "Continuous intelligent agent monitoring",
+        ai_res_title: "Expected Scientific Outcome",
+        ai_res_desc: "Developing a reliable, controllable, and safe autonomous agent architecture for mission-critical information systems.",
+        awards_title: "Awards & Recognition",
+        award_main_badge: "Flagship Honor · State Scholarship",
+        award_main_title: "Laureate of the Alisher Navoi State Scholarship",
+        award_main_desc: "Awarded the State Scholarship pursuant to Order No. 387 of the Ministry of Higher and Secondary Specialized Education of the Republic of Uzbekistan dated November 4, 2009.",
+        certs_title: "Professional Certificates",
+        cert_1: "Certificate on Automated Library-Information Systems from the Republican Union Electronic Catalog Center under the National Library of Uzbekistan named after Alisher Navoi.",
+        cert_2: "International Training Certificate jointly awarded by the Goethe-Institut Tashkent and the National Library of Uzbekistan.",
+        other_awards_title: "Honors & Diplomas",
+        ach_1: "1st Place in the «Tashkent — 2200 Years Old» Scientific Works Competition.",
+        ach_2: "1st Place in the «Our Constitution — Our Honor» Essay Competition.",
+        ach_3: "Certificate of Honor for active participation in the Student Scientific Conference.",
+        ach_4: "Certificate of Commendation from Tashkent State Institute of Culture named after Abdulla Qodiriy for creative excellence.",
+        ach_5: "Encouragement Award in the Republican Competition «National Ideology — Uniting Force of Our People».",
+        contact_title: "Contact",
+        contact_subtitle: "Get in touch for academic collaboration, joint research, information systems, and AI agent architecture projects.",
+        loc_label: "Location",
+        loc_val: "Tashkent, Uzbekistan",
+        dept_label: "Department",
+        dept_val: "Department of Information Technologies, Senior Lecturer",
+        form_title: "Send an Academic Inquiry",
+        form_desc: "Leave your questions or collaboration proposals below.",
+        form_name: "Full Name",
+        form_email: "Email Address",
+        form_subject: "Subject",
+        form_msg: "Message",
+        form_submit: "Send Message",
+        form_success: "Your message has been received! We will respond shortly.",
+        footer_copy: "© 2026 Hilola Eshxonovna Islomova. All rights reserved."
+      },
+      ru: {
+        nav_subtitle: "Академическое портфолио",
+        nav_home: "Главная",
+        nav_bio: "Биография",
+        nav_research: "Научная деятельность",
+        nav_pubs: "Публикации",
+        nav_software: "Разработки",
+        nav_ai: "AI Research Lab",
+        nav_awards: "Награды",
+        nav_contact: "Контакты",
+        hero_motto_short: "Наука. Технологии. Инновации.",
+        hero_desc: "Исследователь, ведущий научную и практическую деятельность в области информационных технологий, электронных библиотек, автоматизированных информационных систем и искусственного интеллекта.",
+        btn_publications: "Научные публикации (177+)",
+        metrics_title: "Научная деятельность в цифрах",
+        metric_1: "Учебно-методических пособий и монографий",
+        metric_2: "Научных статей, тезисов и докладов на конференциях",
+        metric_3: "Государственное свидетельство на ПО",
+        metric_4_title: "Лауреат",
+        metric_4: "Государственная стипендия имени Алишера Навои",
+        hero_focus_label: "Направления исследований:",
+        about_badge: "Академический профиль",
+        about_title: "Обо мне",
+        about_p1: "Хилола Эшхоновна Исломова — специалист, ведущий научно-педагогическую и практическую деятельность в области информатизации, информационно-библиотечных систем, программного обеспечения и цифровых технологий.",
+        about_p2: "Является одним из разработчиков автоматизированной системы корпоративных информационно-ресурсных центров (KARMAT). Обладает богатым научным и практическим опытом в создании электронных библиотек, интеграции информационных ресурсов, формировании баз данных и внедрении информационных систем.",
+        about_p3: "В ходе профессиональной деятельности работала преподавателем, независимым исследователем, системным аналитиком, тестировщиком программного обеспечения и Frontend-разработчиком.",
+        about_p4: "Текущие научные исследования направлены на разработку архитектуры автономных агентов искусственного интеллекта, способных принимать самостоятельные решения, проверять свою деятельность, выявлять и безопасно исправлять ошибки.",
+        motto_title: "Научный девиз",
+        motto_text: "«Вносить вклад в развитие информационного общества посредством цифровизации знаний, совершенствования технологий и создания инновационных решений.»",
+        directions_badge: "Научные приоритеты",
+        directions_title: "Основные направления исследований",
+        dir_1: "Автоматизация информационно-библиотечных систем",
+        dir_2: "Электронные библиотеки и цифровые информационные ресурсы",
+        dir_3: "Библиографические и авторитетные базы данных",
+        dir_4: "Информационная безопасность и управление базами данных",
+        dir_5: "Разработка и тестирование программного обеспечения",
+        dir_6: "Искусственный интеллект и архитектура автономных AI-агентов",
+        bio_title: "Биография",
+        bio_birth: "Хилола Эшхоновна Исломова родилась 14 апреля 1987 года в махалле Ургуч Пахтачийского района Самаркандской области.",
+        bio_current_badge: "Текущая профессиональная деятельность",
+        bio_current_role: "Старший преподаватель кафедры «Информационные технологии» Института переподготовки и повышения квалификации кадров системы высшего образования, независимый исследователь в области информатизации.",
+        bio_edu_title: "Образование",
+        edu_1_title: "Магистратура",
+        edu_1_desc: "Ташкентский государственный институт культуры имени Абдуллы Кадыри",
+        edu_2_title: "Бакалавриат",
+        edu_2_desc: "Ташкентский государственный институт культуры имени Абдуллы Кадыри",
+        edu_3_title: "Академический лицей",
+        edu_3_desc: "Академический лицей имени С.Х. Сирожиддинова при Национальном университете Узбекистана",
+        skills_title: "Профессиональные компетенции",
+        skill_1: "Анализ информационных систем",
+        skill_2: "Формирование баз данных",
+        skill_3: "Биллинговые и CRM-системы",
+        skill_4: "Тестирование программного обеспечения",
+        skill_5: "Frontend-разработка",
+        skill_6: "Создание платформ электронных библиотек",
+        skill_7: "Архитектура агентов искусственного интеллекта",
+        bio_exp_title: "Профессиональный опыт",
+        exp_1_role: "Инженер высшей категории отдела разработки программного обеспечения",
+        exp_1_org: "Филиал «Биллинг Телеком» АК «Узбектелеком»",
+        exp_2_role: "Начальник отдела Информационно-ресурсного центра",
+        exp_2_org: "Узбекский государственный университет мировых языков (УзГУМЯ)",
+        exp_3_role: "Старший преподаватель",
+        exp_3_org: "Институт повышения квалификации и переподготовки кадров системы среднего специального, профессионального образования",
+        exp_4_role: "Старший преподаватель",
+        exp_4_org: "Сеть повышения квалификации при Ташкентском университете информационных технологий имени Мухаммада ал-Хоразмий (ТУИТ)",
+        res_title: "Научная деятельность и проекты",
+        res_subtitle: "Научная деятельность Хилолы Исломовой посвящена автоматизации информационно-библиотечных систем, электронным библиотекам, базам данных, информационной безопасности и цифровым технологиям.",
+        proj_1_title: "Информационная безопасность информационно-библиотечных сетей",
+        proj_1_desc: "Участие в научно-исследовательском проекте, направленном на обеспечение информационной безопасности информационно-библиотечных сетей.",
+        proj_2_title: "Виртуальная корпоративная библиотечная система",
+        proj_2_desc: "Работа в качестве младшего научного сотрудника в проекте по интеграции информационных ресурсов Фундаментальной библиотеки Академии наук РУз и библиотек НИИ.",
+        proj_3_title: "Информационная сеть электронных библиотек",
+        proj_3_desc: "Участие в формировании единой корпоративной системы электронных библиотек для информационно-ресурсных центров учреждений среднего специального и профессионального образования.",
+        proj_4_title: "Электронная база данных авторитетных записей",
+        proj_4_desc: "Участие в исследованиях по систематизации биографических данных выдающихся личностей Узбекистана и созданию электронной базы данных.",
+        proj_5_title: "Партнерство в сфере верховенства закона в Узбекистане",
+        proj_5_desc: "Участие в совместном международном проекте Верховного суда Республики Узбекистан, USAID и Программы развития ООН (ПРООН).",
+        thesis_badge: "Магистерская диссертация",
+        thesis_title: "Создание электронного каталога и полнотекстовой базы данных произведений Алишера Навои",
+        thesis_desc: "В исследовании изучены вопросы оцифровки литературного наследия Алишера Навои, разработки платформы электронной библиотеки, систематизации данных и совершенствования механизмов электронного поиска.",
+        pubs_title: "Научные публикации",
+        pubs_subtitle: "24 учебно-методических пособия и монографии, 177 научных статей, тезисов и докладов на международных конференциях.",
+        tab_all: "Все (17)",
+        tab_mono: "Монографии и пособия (6)",
+        tab_art: "Научные статьи (6)",
+        tab_conf: "Конференции (5)",
+        badge_mono: "Монография / Пособие",
+        badge_art: "Научная статья",
+        badge_conf: "Конференция",
+        profiles_title: "Научные профили и библиографические источники (DOI)",
+        pubs_note: "Примечание: Полный библиографический список и PDF-копии публикаций размещаются в разделе электронной библиотеки.",
+        soft_title: "Программные разработки и технологии",
+        soft_subtitle: "Научно-практические разработки, связанные с информационными системами, программными продуктами, автоматизацией и цифровыми технологиями.",
+        karmat_sub: "Автоматизированная система корпоративных информационно-ресурсных центров",
+        karmat_1: "Электронная каталогизация",
+        karmat_2: "Управление информационными ресурсами",
+        karmat_3: "Формирование баз данных",
+        karmat_4: "Внедрение системы и обучение пользователей",
+        armat_sub: "Автоматизированные библиотечные системы",
+        armat_desc: "Работа с автоматизированными системами информационно-библиотечных учреждений, электронная каталогизация и управление библиографическими данными.",
+        billing_title: "Биллинговые системы",
+        billing_desc: "Опыт системного анализа, технической документации, тестирования и разработки руководств пользователя для телекоммуникационных биллинговых систем.",
+        esud_sub: "Национальная информационная система электронного судопроизводства",
+        esud_desc: "Публикации, посвященные пользовательским возможностям и вопросам эксплуатации национальной информационной системы электронного судопроизводства.",
+        cert_soft_badge: "Официально зарегистрированный программный продукт",
+        cert_soft_desc: "Соответствующая документация и материалы программного продукта размещаются в электронном архиве.",
+        ai_subtitle: "Архитектура агентов искусственного интеллекта, принимающих самостоятельные решения",
+        ai_desc: "Одним из ключевых направлений текущих научных исследований является разработка архитектуры агентов искусственного интеллекта, автономно функционирующих в информационных системах, проверяющих собственные решения, выявляющих ошибки и безопасно их исправляющих.",
+        ai_goal_title: "Цель исследования",
+        ai_goal_desc: "Исследование механизмов принятия решений, самоконтроля и проверки результатов интеллектуальных агентов, работающих в информационных системах.",
+        ai_p1: "Самостоятельное принятие решений",
+        ai_p2: "Самопроверка и верификация решений",
+        ai_p3: "Выявление и анализ ошибок",
+        ai_p4: "Механизмы безопасного исправления",
+        ai_p5: "Интеллектуальный мониторинг",
+        ai_res_title: "Ожидаемый научный результат",
+        ai_res_desc: "Разработка архитектуры агентов, обеспечивающей надежность, управляемость и безопасность в информационных системах.",
+        awards_title: "Награды и признание",
+        award_main_badge: "Главное достижение · Государственная стипендия",
+        award_main_title: "Лауреат Государственной стипендии имени Алишера Навои",
+        award_main_desc: "Награждена государственной стипендией в соответствии с приказом Министерства высшего и среднего специального образования Республики Узбекистан № 387 от 4 ноября 2009 года.",
+        certs_title: "Профессиональные сертификаты",
+        cert_1: "Сертификат Республиканского центра сводного электронного каталога при Национальной библиотеке Узбекистана имени Алишера Навои по изучению автоматизированной информационно-библиотечной системы.",
+        cert_2: "Сертификат международного учебного семинара, организованного представительством Института Гёте в Ташкенте совместно с Национальной библиотекой Узбекистана.",
+        other_awards_title: "Другие достижения и дипломы",
+        ach_1: "1-е место в конкурсе научных работ «Ташкент — 2200 лет».",
+        ach_2: "1-е место в конкурсе эссе «Наша Конституция — наша честь».",
+        ach_3: "Почетная грамота за активное участие в студенческой научной конференции.",
+        ach_4: "Похвальная грамота Ташкентского государственного института культуры имени Абдуллы Кадыри за творческую деятельность.",
+        ach_5: "Поощрительное место в республиканском конкурсе «Национальная идеология — сила, объединяющая наш народ».",
+        contact_title: "Контакты",
+        contact_subtitle: "Для обращений по вопросам научного сотрудничества, совместных исследований, информационных систем и проектов в области ИИ.",
+        loc_label: "Адрес",
+        loc_val: "г. Ташкент, Узбекистан",
+        dept_label: "Кафедра",
+        dept_val: "Кафедра «Информационные технологии», старший преподаватель",
+        form_title: "Отправить сообщение для научного сотрудничества",
+        form_desc: "Оставьте ваши вопросы или предложения.",
+        form_name: "Ваше имя и фамилия",
+        form_email: "Электронная почта",
+        form_subject: "Тема",
+        form_msg: "Текст сообщения",
+        form_submit: "Отправить сообщение",
+        form_success: "Ваше сообщение успешно получено! Мы ответим в ближайшее время.",
+        footer_copy: "© 2026 Хилола Эшхоновна Исломова. Все права защищены."
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+
+      // Update active button state
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('bg-navy', 'text-white', 'shadow-sm');
+        btn.classList.add('text-slate-600');
+      });
+      const activeBtn = document.getElementById('btn-' + lang);
+      if (activeBtn) {
+        activeBtn.classList.remove('text-slate-600');
+        activeBtn.classList.add('bg-navy', 'text-white', 'shadow-sm');
+      }
+
+      // Translate all elements with data-i18n
+      const dict = translations[lang] || translations.uz;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+
+      localStorage.setItem('hilola_portfolio_lang', lang);
+    }
+
+    // Filter Publications
+    function filterPubs(category) {
+      document.querySelectorAll('.pub-tab').forEach(tab => {
+        tab.classList.remove('bg-navy', 'text-white');
+        tab.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      });
+      event.currentTarget.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      event.currentTarget.classList.add('bg-navy', 'text-white');
+
+      document.querySelectorAll('.pub-item').forEach(item => {
+        if (category === 'all' || item.getAttribute('data-category') === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Contact Form Submission
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const feedback = document.getElementById('form-feedback');
+      feedback.classList.remove('hidden');
+      this.reset();
+      setTimeout(() => {
+        feedback.classList.add('hidden');
+      }, 6000);
+    });
+
+    // Initialize saved language
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem('hilola_portfolio_lang') || 'uz';
+      setLanguage(savedLang);
+    });
+  </script>
+</body>
+</html>
