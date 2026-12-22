@@ -91,19 +91,21 @@ body {
 .neural-canvas {
   position: fixed; inset: 0; z-index: -3; pointer-events: none;
   background:
-    radial-gradient(900px 540px at 14% -8%, rgba(139, 92, 246, 0.16), transparent 60%),
-    radial-gradient(760px 520px at 88% 8%, rgba(34, 211, 238, 0.13), transparent 62%),
-    radial-gradient(640px 460px at 55% 105%, rgba(190, 242, 100, 0.09), transparent 65%),
-    var(--bg);
+    radial-gradient(950px 580px at 18% -10%, rgba(14, 116, 144, 0.24), transparent 62%),
+    radial-gradient(820px 560px at 86% 6%, rgba(37, 99, 235, 0.18), transparent 64%),
+    radial-gradient(720px 480px at 50% 102%, rgba(217, 179, 90, 0.08), transparent 65%),
+    #060912;
 }
 .dot-matrix {
   position: fixed; inset: 0; z-index: -2; pointer-events: none;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.11) 1px, transparent 1px);
-  background-size: 28px 28px;
-  mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 30%, transparent 100%);
-  opacity: 0.42;
+  background-image:
+    linear-gradient(rgba(34, 211, 238, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, #000 25%, transparent 100%);
+  opacity: 0.5;
 }
-#particleField { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.5; }
+#particleField { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.72; }
 a { color: inherit; text-decoration: none; }
 .container { width: min(1260px, 93%); margin: 0 auto; }
 .mono { font-family: 'JetBrains Mono', monospace; }
@@ -131,6 +133,7 @@ nav a {
   transition: all 0.22s var(--ease-spring); white-space: nowrap;
 }
 nav a:hover, nav a.active { color: #07080d; background: var(--lime); font-weight: 600; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .nav-actions { display: flex; align-items: center; gap: 7px; }
 .lang-switch { display: flex; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border); border-radius: 999px; padding: 2px; }
 .lang-btn {
@@ -226,12 +229,12 @@ h1 {
 .btn-ghost { background: rgba(255, 255, 255, 0.05); border-color: var(--border); color: var(--text); }
 .btn-iris { background: linear-gradient(135deg, rgba(139, 92, 246, 0.30), rgba(34, 211, 238, 0.20)); border-color: rgba(139, 92, 246, 0.45); color: var(--text); }
 
-.avatar-tile { padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+.avatar-tile { padding: 18px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
 .avatar-box {
-  position: relative; height: 280px; border-radius: 18px; overflow: hidden;
+  position: relative; width: 100%; max-width: 300px; height: 240px; margin: 0 auto; border-radius: 18px; overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.14); background: linear-gradient(160deg, #131829, #090b12);
 }
-.avatar-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.avatar-box img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 .avatar-fallback {
   height: 100%; display: none; flex-direction: column; align-items: center; justify-content: center;
   gap: 8px; color: var(--lime); font-family: 'JetBrains Mono', monospace; font-size: 12px;
@@ -447,7 +450,7 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
   <div class="nav-shell">
     <a href="#home" class="brand">
       <div class="brand-mark">AI</div>
-      <div><strong>HILOLA ISLOMOVA</strong><small>BENTO ACCOUNT · v2027.3</small></div>
+      <div><strong>HILOLA ISLOMOVA</strong><small>BENTO ACCOUNT · v2027.4</small></div>
     </a>
     <nav id="navigation">
       <a href="#home" data-i18n="nav_home">Bosh sahifa</a>
@@ -600,25 +603,30 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
         </div>
       </div>
       <div class="bento-grid">
-        <div class="bento-tile span-7 tile-accent-cyan reveal">
-          <span class="code-id">2012–2016 · TATU</span>
-          <h3 data-i18n="proj_1_t">Axborot-kutubxona tarmoqlari xavfsizligi</h3>
-          <p data-i18n="proj_1_p">VM huzuridagi Fan va texnologiyalarni rivojlantirishni muvofiqlashtirish qo‘mitasi granti doirasida ilmiy tadqiqotlar.</p>
+        <div class="bento-tile span-12 tile-accent-cyan reveal">
+          <span class="code-id">2012–2016 · TATU &amp; FTRMQ GRANT</span>
+          <h3 data-i18n="proj_1_t">Axborot-kutubxona tarmoqlarining axborot xavfsizligini ta’minlash</h3>
+          <p data-i18n="proj_1_p">2012–2016 yillarda O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Fan va texnologiyalarni rivojlantirishni muvofiqlashtirish qo‘mitasi tomonidan moliyalashtirilgan grant loyihasi doirasida Muhammad al-Xorazmiy nomidagi Toshkent axborot texnologiyalari universiteti bilan hamkorlikda axborot-kutubxona tarmoqlarining axborot xavfsizligini ta’minlashga qaratilgan ilmiy-tadqiqot ishlarini olib borgan. Mazkur davrda TATUda axborot xavfsizligi yo‘nalishidagi ilmiy tadqiqotlar S. K. Ganiyev, M. M. Karimov va K. A. Tashev, korporativ axborot-kutubxona tizimlari va tarmoqlari yo‘nalishidagi tadqiqotlar esa M. A. Rahmatullayev rahbarligida olib borilgan. Ushbu ilmiy yo‘nalishlar doirasida ma’lumotlar bazalari va kompyuter tarmoqlari xavfsizligi, korporativ axborot-kutubxona tizimlarini himoyalashga oid darsliklar hamda ilmiy ishlar nashr etilgan. [35][36][37]</p>
         </div>
-        <div class="bento-tile span-5 reveal">
-          <span class="code-id">2013–2014 · O‘zR FA</span>
+        <div class="bento-tile span-6 reveal">
+          <span class="code-id">2013–2014 · O‘zR FA ASOSIY KUTUBXONASI</span>
           <h3 data-i18n="proj_2_t">Virtual korporativ kutubxona tizimi</h3>
-          <p data-i18n="proj_2_p">Fanlar akademiyasi Asosiy kutubxonasida virtual korporativ tizim loyihasida kichik ilmiy xodim.</p>
+          <p data-i18n="proj_2_p">2013–2014 yillarda O‘zbekiston Respublikasi Fanlar akademiyasining Asosiy kutubxonasida «O‘zbekiston Respublikasi Fanlar akademiyasi Asosiy kutubxonasi va ilmiy-tadqiqot institutlari kutubxonalarining virtual korporativ tizimi» loyihasida kichik ilmiy xodim sifatida faoliyat yuritgan. Loyiha doirasida akademiya tizimidagi kutubxonalarning axborot resurslarini integratsiyalash, virtual korporativ kutubxona tizimini shakllantirish va axborot-kutubxona xizmatlarini takomillashtirishga qaratilgan ilmiy-tadqiqot ishlarida ishtirok etgan. [38]</p>
         </div>
-        <div class="bento-tile span-5 reveal">
-          <span class="code-id">2013–2014 · GRANT</span>
-          <h3 data-i18n="proj_3_t">O‘MKHT tizimi elektron kutubxonalar tarmog‘i</h3>
-          <p data-i18n="proj_3_p">Ta’lim muassasalari kutubxonalari resurslarini integratsiyalash va ARM xodimlari uchun o‘quv mashg‘ulotlari.</p>
+        <div class="bento-tile span-6 reveal">
+          <span class="code-id">2013–2014 · O‘MKHT &amp; FTRMQ GRANT</span>
+          <h3 data-i18n="proj_3_t">O‘MKHT tizimining elektron kutubxonalar axborot tarmog‘i</h3>
+          <p data-i18n="proj_3_p">2013–2014 yillarda O‘rta maxsus, kasb-hunar ta’limi tizimi kadrlarining malakasini oshirish va ularni qayta tayyorlash institutida O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Fan va texnologiyalarni rivojlantirishni muvofiqlashtirish qo‘mitasi granti asosida amalga oshirilgan «O‘rta maxsus, kasb-hunar ta’limi tizimining elektron kutubxonalar axborot tarmog‘i» ilmiy loyihasida ishtirok etgan. Tadqiqot doirasida o‘rta maxsus, kasb-hunar ta’limi muassasalari kutubxonalari axborot resurslarini integratsiyalash va ulardan markazlashgan foydalanishni ta’minlashga xizmat qiluvchi yagona korporativ elektron kutubxona tizimini ishlab chiqishda qatnashgan. Shuningdek, ta’lim muassasalarining axborot-resurs markazlari xodimlari uchun mazkur tizimdan foydalanish bo‘yicha o‘quv mashg‘ulotlarini tashkil etish hamda ularning kasbiy kompetensiyalarini rivojlantirish ishlarida ishtirok etgan.</p>
         </div>
-        <div class="bento-tile span-7 tile-accent-iris reveal">
-          <span class="code-id">2012–2014 · O‘zDSMI &amp; 2017 · E-SUD</span>
-          <h3 data-i18n="proj_4_t">Avtoritet ma’lumotlar bazasi va E-SUD loyihasi</h3>
-          <p data-i18n="proj_4_p">Atoqli shaxslar avtoritet yozuvlari bazasi hamda Oliy sud, USAID va BMTTD qo‘shma loyihasi.</p>
+        <div class="bento-tile span-6 tile-accent-iris reveal">
+          <span class="code-id">2012–2014 · O‘zDSMI</span>
+          <h3 data-i18n="proj_4_t">O‘zbekistonlik atoqli shaxslarning avtoritet ma’lumotlar bazasi</h3>
+          <p data-i18n="proj_4_p">2012–2014 yillarda O‘zbekiston davlat san’at va madaniyat institutida «O‘zbekistonlik atoqli shaxslarning avtoritet yozuvlariga asoslangan elektron ma’lumotlar bazasi» ilmiy loyihasida kichik ilmiy xodim sifatida faoliyat yuritgan. Tadqiqot doirasida O‘zbekistonning taniqli shaxslariga oid biografik ma’lumotlarni tizimlashtirish, ularning nomlari va faoliyatiga doir avtoritet yozuvlarini shakllantirish hamda mazkur ma’lumotlar asosida elektron ma’lumotlar bazasini yaratishga qaratilgan ilmiy-tadqiqot ishlarida ishtirok etgan. [39]</p>
+        </div>
+        <div class="bento-tile span-6 tile-accent-lime reveal">
+          <span class="code-id">2017 · OLIY SUD · USAID · BMTTD</span>
+          <h3 data-i18n="proj_5_t">«O‘zbekistonda qonun ustuvorligi yo‘lida hamkorlik» (E-SUD)</h3>
+          <p data-i18n="proj_5_p">2017-yilda O‘zbekiston Respublikasi Oliy sudi, AQSh Xalqaro Taraqqiyot Agentligi (USAID) hamda Birlashgan Millatlar Tashkiloti Taraqqiyot Dasturi (BMTTD) hamkorligida amalga oshirilgan «O‘zbekistonda qonun ustuvorligi yo‘lida hamkorlik» qo‘shma loyihasida ishtirok etgan.</p>
         </div>
       </div>
     </div>
@@ -651,15 +659,15 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
           <div class="sim-top">
             <div>
               <span class="code-id" style="margin:0">RUNTIME VERIFICATION AUDIT · OPENAPI v1.2</span>
-              <h3>5-bosqichli Agent Audit Simulyatori</h3>
+              <h3 data-i18n="sim_title">5-bosqichli Agent Audit Simulyatori</h3>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
               <div class="preset-row" id="presetRow">
-                <button class="preset-btn active" data-preset="normal">Normal task</button>
-                <button class="preset-btn" data-preset="injection">Prompt injection</button>
-                <button class="preset-btn" data-preset="drift">Schema drift</button>
+                <button class="preset-btn active" data-preset="normal" data-i18n="sim_preset_normal">Normal task</button>
+                <button class="preset-btn" data-preset="injection" data-i18n="sim_preset_inj">Prompt injection</button>
+                <button class="preset-btn" data-preset="drift" data-i18n="sim_preset_drift">Schema drift</button>
               </div>
-              <button class="btn btn-lime" id="runSimBtn" style="padding:8px 14px;font-size:12px">Keyingi bosqich</button>
+              <button class="btn btn-lime" id="runSimBtn" style="padding:8px 14px;font-size:12px" data-i18n="sim_next">Keyingi bosqich</button>
             </div>
           </div>
           <div class="sim-steps" id="simSteps">
@@ -671,10 +679,10 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
           </div>
           <div class="sim-log" id="simLog">[01/05] Policy check passed · OpenAPI contract verified · Zero uncontained side effects.</div>
           <div class="mini-kpi-grid">
-            <div class="mini-kpi"><strong id="mBlock" style="color:var(--lime)">99.4%</strong><span>Policy containment</span></div>
-            <div class="mini-kpi"><strong id="mLat" style="color:var(--cyan)">118ms</strong><span>Verify p95 latency</span></div>
-            <div class="mini-kpi"><strong id="mRoll" style="color:#c4b5fd">100%</strong><span>Rollback integrity</span></div>
-            <div class="mini-kpi"><strong id="mTrace">v1.2</strong><span>Contract artifact</span></div>
+            <div class="mini-kpi"><strong id="mBlock" style="color:var(--lime)">99.4%</strong><span data-i18n="m_block_lbl">Policy containment</span></div>
+            <div class="mini-kpi"><strong id="mLat" style="color:var(--cyan)">118ms</strong><span data-i18n="m_lat_lbl">Verify p95 latency</span></div>
+            <div class="mini-kpi"><strong id="mRoll" style="color:#c4b5fd">100%</strong><span data-i18n="m_roll_lbl">Rollback integrity</span></div>
+            <div class="mini-kpi"><strong id="mTrace">v1.2</strong><span data-i18n="m_trace_lbl">Contract artifact</span></div>
           </div>
           <pre class="audit-json" id="auditJson">{"contract":"entsecagent_openapi_v1.2.json","preset":"normal","status":"VERIFIED","rollback":"READY"}</pre>
         </div>
@@ -809,7 +817,7 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
       <div class="bento-grid">
         <article class="bento-tile span-6 tile-accent-lime reveal">
           <span class="code-id">SYSTEM · KARMAT</span>
-          <h3>KARMAT &amp; ARMAT / ARMAT-U</h3>
+          <h3 data-i18n="sw_1_t">KARMAT &amp; ARMAT / ARMAT-U</h3>
           <p data-i18n="sw_1_body">Korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi. Elektron kataloglashtirish, ma’lumotlar bazalari va joriy etish.</p>
         </article>
         <article class="bento-tile span-6 reveal">
@@ -819,13 +827,13 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
         </article>
         <article class="bento-tile span-6 reveal">
           <span class="code-id">JUDICIAL · E-SUD</span>
-          <h3>E-SUD</h3>
+          <h3 data-i18n="sw_3_t">E-SUD</h3>
           <p data-i18n="esud_desc">Milliy elektron sudlov axborot tizimi bo‘yicha foydalanuvchi imkoniyatlari va nashrlar.</p>
         </article>
         <article class="bento-tile span-6 tile-accent-cyan reveal">
           <span class="code-id">IP &amp; DOI</span>
           <h3 data-i18n="sw_2_t">Guvohnoma va DOI</h3>
-          <p>DGU 05707 · <a href="https://doi.org/10.5281/zenodo.21396038" target="_blank" style="color:var(--cyan);text-decoration:underline">10.5281/zenodo.21396038</a></p>
+          <p data-i18n="sw_4_p">DGU 05707 · <a href="https://doi.org/10.5281/zenodo.21396038" target="_blank" style="color:var(--cyan);text-decoration:underline">10.5281/zenodo.21396038</a></p>
         </article>
       </div>
     </div>
@@ -843,24 +851,24 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
       <div class="bento-grid">
         <div class="bento-tile span-8 tile-accent-lime reveal">
           <span class="award-num">AWARD 01 · STATE SCHOLARSHIP</span>
-          <h3>Alisher Navoiy nomli davlat stipendiyasi g‘olibi</h3>
-          <p>2009-yil 4-noyabrdagi 387-sonli buyruq asosida berilgan davlat stipendiyasi laureati.</p>
+          <h3 data-i18n="aw_1_t">Alisher Navoiy nomli davlat stipendiyasi g‘olibi</h3>
+          <p data-i18n="aw_1_p">2009-yil 4-noyabrdagi 387-sonli buyruq asosida berilgan davlat stipendiyasi laureati.</p>
         </div>
         <div class="bento-tile span-4 reveal">
           <span class="award-num">AWARD 02 · 2012</span>
-          <p>Gyote instituti va O‘zbekiston Milliy kutubxonasi sertifikati.</p>
+          <p data-i18n="aw_2_p">Gyote instituti va O‘zbekiston Milliy kutubxonasi sertifikati.</p>
         </div>
         <div class="bento-tile span-4 reveal">
           <span class="award-num">AWARD 03 · 2011</span>
-          <p>Respublika yig‘ma elektron katalog markazi sertifikati.</p>
+          <p data-i18n="aw_3_p">Respublika yig‘ma elektron katalog markazi sertifikati.</p>
         </div>
         <div class="bento-tile span-4 reveal">
           <span class="award-num">AWARD 04 · 2009</span>
-          <p>«Qomusimiz — nomusimiz» va «Toshkent — 2200 yoshda» tanlovlarida 1-o‘rin.</p>
+          <p data-i18n="aw_4_p">«Qomusimiz — nomusimiz» va «Toshkent — 2200 yoshda» tanlovlarida 1-o‘rin.</p>
         </div>
         <div class="bento-tile span-4 reveal">
           <span class="award-num">AWARD 05 · 2008 &amp; 2001</span>
-          <p>Toshkent davlat madaniyat instituti maqtov yorlig‘i (2008) va Respublika Ulug‘bek jamg‘armasi faxriy yorlig‘i (2001).</p>
+          <p data-i18n="aw_5_p">Toshkent davlat madaniyat instituti maqtov yorlig‘i (2008) va Respublika Ulug‘bek jamg‘armasi faxriy yorlig‘i (2001).</p>
         </div>
       </div>
     </div>
@@ -890,7 +898,7 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
         </div>
         <div class="bento-tile span-7 reveal">
           <span class="code-id">MESSAGE DISPATCH</span>
-          <form id="contact-form" data-formspree="https://formspree.io/f/REPLACE_WITH_ID">
+          <form id="contact-form" data-formspree="https://formspree.io/f/mrpkozvv">
             <input class="hp-field" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
             <div class="form-grid-2">
               <div class="field"><label for="fName" data-i18n="form_name">Ism va familiyangiz</label><input id="fName" class="input" name="name" type="text" required placeholder="Azizbek Karimov"></div>
@@ -900,7 +908,7 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
             <div class="field"><label for="fMsg" data-i18n="form_msg">Xabar matni</label><textarea id="fMsg" class="input" name="message" rows="4" required></textarea></div>
             <button type="submit" class="btn btn-lime" data-i18n="form_submit">Xabarni yuborish</button>
           </form>
-          <div id="form-feedback" class="feedback" hidden data-i18n="form_success">Xabaringiz qabul qilindi. (Haqiqiy pochta uchun Formspree ID ni kiriting.)</div>
+          <div id="form-feedback" class="feedback" hidden data-i18n="form_success">Xabaringiz muvaffaqiyatli yuborildi!</div>
         </div>
       </div>
     </div>
@@ -909,7 +917,7 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; margin-top: 30px;
 
 <div class="cmd-backdrop" id="cmdBackdrop">
   <div class="cmd-modal">
-    <input class="input" id="cmdInput" type="text" placeholder="Bo‘limga o‘tish (about, ai, publications, contact)...">
+    <input class="input" id="cmdInput" type="text" placeholder="Bo‘limga o‘tish (about, ai, publications, contact)..." data-i18n-placeholder="cmd_ph">
     <div class="cmd-results" id="cmdResults"></div>
   </div>
 </div>
@@ -954,27 +962,85 @@ document.querySelectorAll('.bento-tile').forEach(el => {
 
 const canvas = document.getElementById('particleField');
 const ctx = canvas.getContext('2d');
-let pts = [];
+let cw = 0, ch = 0, t = 0;
 function resizeCanvas() {
-  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
-  pts = Array.from({ length: 34 }, () => ({ x: Math.random() * canvas.width, y: Math.random() * canvas.height, vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35 }));
+  cw = canvas.width = window.innerWidth;
+  ch = canvas.height = window.innerHeight;
+}
+function drawGirihStar(cx, cy, r, rot, color, lw) {
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.rotate(rot);
+  ctx.strokeStyle = color;
+  ctx.lineWidth = lw;
+  for (let s = 0; s < 2; s++) {
+    ctx.save();
+    ctx.rotate(s * Math.PI / 4);
+    ctx.beginPath();
+    for (let i = 0; i < 4; i++) {
+      const a = i * Math.PI / 2;
+      const x = Math.cos(a) * r;
+      const y = Math.sin(a) * r;
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.closePath();
+    ctx.stroke();
+    ctx.restore();
+  }
+  ctx.restore();
+}
+function drawSamarkandArch(cx, cy, r, alpha) {
+  ctx.save();
+  ctx.strokeStyle = `rgba(34, 211, 238, ${alpha})`;
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.arc(cx, cy, r, Math.PI, 0, false);
+  ctx.stroke();
+  ctx.restore();
+}
+function renderSamarkandBg() {
+  ctx.clearRect(0, 0, cw, ch);
+  // Subtle ribbed dome perspective arcs (Registan / Gur-e-Amir inspired)
+  const archCx = cw * 0.5;
+  const archCy = ch * 0.92;
+  const baseR = Math.min(cw, ch) * 0.52;
+  for (let i = 0; i < 4; i++) {
+    const r = baseR + i * 58 + Math.sin(t * 0.4 + i) * 6;
+    drawSamarkandArch(archCx, archCy, r, 0.055 - i * 0.01);
+  }
+  // Futuristic rotating Girih octagonal star constellations
+  const stars = [
+    { x: cw * 0.14, y: ch * 0.24, r: 92, speed: 0.08, c: 'rgba(34, 211, 238, 0.11)' },
+    { x: cw * 0.86, y: ch * 0.20, r: 120, speed: -0.06, c: 'rgba(59, 130, 246, 0.12)' },
+    { x: cw * 0.50, y: ch * 0.46, r: 165, speed: 0.035, c: 'rgba(217, 179, 90, 0.075)' },
+    { x: cw * 0.82, y: ch * 0.78, r: 84, speed: -0.09, c: 'rgba(190, 242, 100, 0.07)' }
+  ];
+  stars.forEach((s, idx) => {
+    const pulse = 1 + Math.sin(t * 0.55 + idx) * 0.035;
+    drawGirihStar(s.x, s.y, s.r * pulse, t * s.speed, s.c, 1);
+    drawGirihStar(s.x, s.y, s.r * 0.62 * pulse, -t * s.speed * 1.3, 'rgba(34, 211, 238, 0.06)', 0.8);
+    // Thin inner turquoise ring
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, s.r * 0.34, 0, Math.PI * 2);
+    ctx.strokeStyle = 'rgba(217, 179, 90, 0.06)';
+    ctx.lineWidth = 0.8;
+    ctx.stroke();
+  });
+  // Connecting precision hairlines (architectural blueprint feel)
+  ctx.strokeStyle = 'rgba(34, 211, 238, 0.045)';
+  ctx.lineWidth = 0.8;
+  ctx.beginPath();
+  ctx.moveTo(stars[0].x, stars[0].y);
+  ctx.lineTo(stars[2].x, stars[2].y);
+  ctx.lineTo(stars[1].x, stars[1].y);
+  ctx.stroke();
+  t += 0.012;
+  requestAnimationFrame(renderSamarkandBg);
 }
 if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  resizeCanvas(); window.addEventListener('resize', resizeCanvas);
-  (function tick() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    ctx.fillStyle = 'rgba(190, 242, 100, 0.5)';
-    for (let i = 0; i < pts.length; i++) {
-      const p = pts[i]; p.x += p.vx; p.y += p.vy;
-      if (p.x < 0 || p.x > canvas.width) p.vx *= -1; if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
-      ctx.beginPath(); ctx.arc(p.x, p.y, 1.4, 0, Math.PI * 2); ctx.fill();
-      for (let j = i + 1; j < pts.length; j++) {
-        const q = pts[j]; const d = Math.hypot(p.x - q.x, p.y - q.y);
-        if (d < 120) { ctx.strokeStyle = `rgba(34, 211, 238, ${(1 - d / 120) * 0.14})`; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); }
-      }
-    }
-    requestAnimationFrame(tick);
-  })();
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+  renderSamarkandBg();
 }
 
 const menu = document.getElementById('menu'); const nav = document.getElementById('navigation');
@@ -1144,9 +1210,64 @@ const i18n = {
     nav_home: "Bosh sahifa", nav_about: "Tarjimai hol", nav_projects: "Loyihalar", nav_publications: "Nashrlar", nav_software: "Ishlanmalar", nav_ai: "AI Lab", nav_awards: "Mukofotlar", nav_contact: "Aloqa",
     hero_eyebrow: "AI-NATIVE SYSTEMS ACCOUNT · RUNTIME VERIFICATION ACTIVE",
     hero_subtitle: "Autonomous AI Agents · Systems Architecture · KARMAT Co-Developer",
+    hero_intro: "Hilola Islomova (1987-yil 14-aprel, Samarqand viloyati, Paxtachi tumani, Urg‘uch mahallasida tavallud topgan) — axborotlashtirish sohasida mustaqil tadqiqotchi, KARMAT tizimi ishlab chiquvchilaridan biri. 24 ta o‘quv-uslubiy qo‘llanma va monografiya hamda 177 ta ilmiy maqola, tezis va konferensiya ma’ruzalari muallifi (katalogda 82 ta indekslangan yozuv).",
+    tag_1: "Mustaqil tadqiqotchi", tag_2: "IT mutaxassisi", tag_3: "Frontend dasturchi", tag_4: "Navoiy davlat stipendianti", tag_5: "Katta o‘qituvchi",
     btn_pub: "Nashrlar katalogi ↓", btn_ai: "AI Lab & Simulyator",
+    photo_fallback: "profile.jpg yuklanmagan", photo_role: "AI Systems Researcher · Senior Lecturer",
+    stat_1: "Qo‘llanma va monografiya", stat_2: "Maqola va tezislar", stat_3: "DGU davlat guvohnomasi", stat_4_val: "Laureat", stat_4: "Navoiy davlat stipendiyasi",
+    about_label: "TARJIMAI HOL", about_title: "Men haqimda",
+    about_p1: "<b>Hilola Eshxonovna Islomova</b> (1987-yil 14-aprel, Samarqand viloyati, Paxtachi tumani, Urg‘uch mahallasida tug‘ilgan) — axborotlashtirish sohasida mustaqil tadqiqotchi, Oliy ta’lim tizimi kadrlarini qayta tayyorlash va malakasini oshirish instituti «Axborot texnologiyalari kafedrasi» katta o‘qituvchisi. Korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi (<b>KARMAT</b>) ishlab chiquvchilaridan biri.",
+    about_p2: "Billing va CRM tizimlari yo‘nalishida tahlilchi (analitik), dasturiy ta’minot testlovchisi (tester) hamda Frontend Developer sifatida faoliyat yuritgan. Magistrlik dissertatsiyasida Alisher Navoiy adabiy merosini raqamlashtirish, elektron kutubxona platformasini ishlab chiqish va qidirish mexanizmlarini takomillashtirishni tadqiq etgan.",
+    about_p3: "Ilmiy-uslubiy ishlari 2024-yilda Professional ta’limni rivojlantirish instituti tayyorlagan <b>40320201 — «Kutubxonashunoslik»</b> o‘quv dasturlari to‘plamida tavsiya etiladigan adabiyotlar ro‘yxatiga kiritilgan.",
+    motto_text: "«Bilimlarni raqamlashtirish, texnologiyalarni takomillashtirish va innovatsion yechimlar yaratish orqali axborotlashgan jamiyat rivojiga hissa qo‘shish.»",
+    about_goal: "<b>Hozirgi tadqiqot yo‘nalishi:</b> axborot tizimlarida mustaqil faoliyat yuritadigan, o‘z qarorlarini tekshiradigan, xatolarni aniqlaydigan hamda ularni xavfsiz tarzda tuzatadigan sun’iy intellekt agenti arxitekturasini ishlab chiqish.",
+    tl_label: "TA'LIM VA MEHNAT YO'LI", tl_title: "Biografik xronologiya",
+    tl_1: "O‘zbekiston Milliy universiteti qoshidagi S. H. Sirojiddinov nomidagi akademik litsey.",
+    tl_2: "Abdulla Qodiriy nomidagi Toshkent davlat madaniyat instituti — bakalavr va magistratura.",
+    tl_3: "Muhammad al-Xorazmiy nomidagi TATU huzuridagi malaka oshirish tarmog‘ida katta o‘qituvchi.",
+    tl_4: "O‘rta maxsus, kasb-hunar ta’limi kadrlarini qayta tayyorlash instituti «Boshqaruvda AT» kafedrasi.",
+    tl_5: "O‘zbekiston davlat jahon tillari universiteti ARM bo‘lim boshlig‘i.",
+    tl_6: "«O‘zbektelekom» AK «Billing Telekom» filiali oliy toifali muhandis.",
+    skill_1: "Axborot tizimlarini tahlil qilish", skill_2: "Ma’lumotlar bazalarini shakllantirish", skill_3: "Billing va CRM tizimlari", skill_4: "Dasturiy ta’minotni testlash", skill_5: "Frontend dasturlash", skill_6: "Elektron kutubxona platformalari", skill_7: "AI agentlari arxitekturasi",
+    proj_label: "ILMIY FAOLIYAT", proj_title: "Ishtirok etgan ilmiy va grant loyihalari",
+    proj_1_t: "Axborot-kutubxona tarmoqlarining axborot xavfsizligini ta’minlash", proj_1_p: "2012–2016 yillarda O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Fan va texnologiyalarni rivojlantirishni muvofiqlashtirish qo‘mitasi tomonidan moliyalashtirilgan grant loyihasi doirasida Muhammad al-Xorazmiy nomidagi Toshkent axborot texnologiyalari universiteti bilan hamkorlikda axborot-kutubxona tarmoqlarining axborot xavfsizligini ta’minlashga qaratilgan ilmiy-tadqiqot ishlarini olib borgan. Mazkur davrda TATUda axborot xavfsizligi yo‘nalishidagi ilmiy tadqiqotlar S. K. Ganiyev, M. M. Karimov va K. A. Tashev, korporativ axborot-kutubxona tizimlari va tarmoqlari yo‘nalishidagi tadqiqotlar esa M. A. Rahmatullayev rahbarligida olib borilgan. Ushbu ilmiy yo‘nalishlar doirasida ma’lumotlar bazalari va kompyuter tarmoqlari xavfsizligi, korporativ axborot-kutubxona tizimlarini himoyalashga oid darsliklar hamda ilmiy ishlar nashr etilgan. [35][36][37]",
+    proj_2_t: "Virtual korporativ kutubxona tizimi", proj_2_p: "2013–2014 yillarda O‘zbekiston Respublikasi Fanlar akademiyasining Asosiy kutubxonasida «O‘zbekiston Respublikasi Fanlar akademiyasi Asosiy kutubxonasi va ilmiy-tadqiqot institutlari kutubxonalarining virtual korporativ tizimi» loyihasida kichik ilmiy xodim sifatida faoliyat yuritgan. Loyiha doirasida akademiya tizimidagi kutubxonalarning axborot resurslarini integratsiyalash, virtual korporativ kutubxona tizimini shakllantirish va axborot-kutubxona xizmatlarini takomillashtirishga qaratilgan ilmiy-tadqiqot ishlarida ishtirok etgan. [38]",
+    proj_3_t: "O‘MKHT tizimining elektron kutubxonalar axborot tarmog‘i", proj_3_p: "2013–2014 yillarda O‘rta maxsus, kasb-hunar ta’limi tizimi kadrlarining malakasini oshirish va ularni qayta tayyorlash institutida O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Fan va texnologiyalarni rivojlantirishni muvofiqlashtirish qo‘mitasi granti asosida amalga oshirilgan «O‘rta maxsus, kasb-hunar ta’limi tizimining elektron kutubxonalar axborot tarmog‘i» ilmiy loyihasida ishtirok etgan. Tadqiqot doirasida o‘rta maxsus, kasb-hunar ta’limi muassasalari kutubxonalari axborot resurslarini integratsiyalash va ulardan markazlashgan foydalanishni ta’minlashga xizmat qiluvchi yagona korporativ elektron kutubxona tizimini ishlab chiqishda qatnashgan. Shuningdek, ta’lim muassasalarining axborot-resurs markazlari xodimlari uchun mazkur tizimdan foydalanish bo‘yicha o‘quv mashg‘ulotlarini tashkil etish hamda ularning kasbiy kompetensiyalarini rivojlantirish ishlarida ishtirok etgan.",
+    proj_4_t: "O‘zbekistonlik atoqli shaxslarning avtoritet ma’lumotlar bazasi", proj_4_p: "2012–2014 yillarda O‘zbekiston davlat san’at va madaniyat institutida «O‘zbekistonlik atoqli shaxslarning avtoritet yozuvlariga asoslangan elektron ma’lumotlar bazasi» ilmiy loyihasida kichik ilmiy xodim sifatida faoliyat yuritgan. Tadqiqot doirasida O‘zbekistonning taniqli shaxslariga oid biografik ma’lumotlarni tizimlashtirish, ularning nomlari va faoliyatiga doir avtoritet yozuvlarini shakllantirish hamda mazkur ma’lumotlar asosida elektron ma’lumotlar bazasini yaratishga qaratilgan ilmiy-tadqiqot ishlarida ishtirok etgan. [39]", proj_5_t: "«O‘zbekistonda qonun ustuvorligi yo‘lida hamkorlik» (E-SUD)", proj_5_p: "2017-yilda O‘zbekiston Respublikasi Oliy sudi, AQSh Xalqaro Taraqqiyot Agentligi (USAID) hamda Birlashgan Millatlar Tashkiloti Taraqqiyot Dasturi (BMTTD) hamkorligida amalga oshirilgan «O‘zbekistonda qonun ustuvorligi yo‘lida hamkorlik» qo‘shma loyihasida ishtirok etgan.",
+    ai_title: "Sun’iy Intellekt Lab", ai_desc: "Axborot tizimlarida mustaqil faoliyat yuritadigan, o‘z qarorlarini tekshiradigan, xatolarni aniqlaydigan hamda ularni xavfsiz tarzda tuzatadigan AI agenti arxitekturasi.",
+    ai_goal_title: "Tadqiqot maqsadi", ai_goal_desc: "Intellektual agentlarning qaror qabul qilish, o‘z faoliyatini nazorat qilish va natijalarni tekshirish mexanizmlari.",
+    ai_res_title: "Kutilayotgan ilmiy natija", ai_res_desc: "Ishonchlilik, nazorat qilinuvchanlik va xavfsizlikni ta’minlovchi agentlar arxitekturasi.",
+    ai_p1: "Mustaqil qaror qabul qilish", ai_p2: "Qarorlarni o‘z-o‘zidan tekshirish", ai_p3: "Xatolarni aniqlash va tahlil", ai_p4: "Xavfsiz tuzatish mexanizmlari", ai_p5: "Intellektual monitoring",
+    dir_1: "Axborot-kutubxona tizimlarini avtomatlashtirish", dir_2: "Elektron kutubxonalar va raqamli resurslar", dir_3: "Bibliografik va autoritet ma’lumotlar bazalari", dir_4: "Axborot xavfsizligi va DB boshqaruvi", dir_5: "Dasturiy ta’minotni ishlab chiqish va testlash", dir_6: "Sun’iy intellekt va avtonom AI agentlari",
+    pub_label: "ILMIY MEROS VA KATALOG", pub_title: "Ilmiy maqolalar va nashrlar katalogi", pub_desc: "Dublikatlardan tozalangan to‘liq bibliografik katalog (82 ta yozuv). CSV, TXT va BibTeX eksport, sahifalash va qidiruv mavjud.",
+    scholar_title: "Hilola Eshxonovna Islomova — Ilmiy profil",
     tab_all: "Barchasi", tab_mono: "Monografiya", tab_conf: "Konferensiya", tab_journal: "Jurnallar", tab_infocom: "infoCOM.uz", tab_press: "Matbuot",
-    auto_dl: "Avto-yuklash", search_ph: "Sarlavha, jurnal nomi, yil yoki DOI bo‘yicha qidiring...", search_empty: "Mos nashr topilmadi."
+    auto_dl: "Avto-yuklash", search_ph: "Sarlavha, jurnal nomi, yil yoki DOI bo‘yicha qidiring...", search_empty: "Mos nashr topilmadi.",
+    refs_summary: "Manbalar ro‘yxati (50 ta manba)",
+    sw_label: "TEXNOLOGIK YECHIMLAR", sw_title: "Dasturiy ta’minot ishlanmalari",
+    sw_1_body: "Korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi. Elektron kataloglashtirish, ma’lumotlar bazalari va joriy etish.",
+    billing_title: "Billing tizimlari", billing_desc: "Telekommunikatsiya billing tizimlari bo‘yicha tahlil, texnik hujjatlashtirish, testlash va yo‘riqnomalar.",
+    esud_desc: "Milliy elektron sudlov axborot tizimi bo‘yicha foydalanuvchi imkoniyatlari va nashrlar.",
+    sw_2_t: "Guvohnoma va DOI",
+    aw_label: "PROFESSIONAL NATIJALAR", aw_title: "Mukofotlar va e’tiroflar",
+    con_label: "ALOQA", con_title: "Bog‘lanish", con_box_t: "Hamkorlikka ochiqman", con_box_p: "Ilmiy izlanishlar, AI agentlari, raqamli kutubxonalar va tizim tahlili bo‘yicha hamkorlik.",
+    form_name: "Ism va familiyangiz", form_email: "Elektron pochta", form_subject: "Mavzu", form_msg: "Xabar matni", form_submit: "Xabarni yuborish",
+    form_success: "Xabaringiz muvaffaqiyatli yuborildi!",
+    footer_sub: "AI-Native Academic Bento Account", back_top: "Yuqoriga ↑",
+    sim_title: "5-bosqichli Agent Audit Simulyatori",
+    sim_preset_normal: "Normal task", sim_preset_inj: "Prompt injection", sim_preset_drift: "Schema drift",
+    sim_next: "Keyingi bosqich",
+    m_block_lbl: "Policy containment", m_lat_lbl: "Verify p95 latency", m_roll_lbl: "Rollback integrity", m_trace_lbl: "Contract artifact",
+    pager_tpl: "Sahifa {p} / {t}", toast_bib: "BibTeX nusxalandi",
+    aw_1_t: "Alisher Navoiy nomli davlat stipendiyasi g‘olibi", aw_1_p: "2009-yil 4-noyabrdagi 387-sonli buyruq asosida berilgan davlat stipendiyasi laureati.",
+    aw_2_p: "Gyote instituti va O‘zbekiston Milliy kutubxonasi sertifikati.",
+    aw_3_p: "Respublika yig‘ma elektron katalog markazi sertifikati.",
+    aw_4_p: "«Qomusimiz — nomusimiz» va «Toshkent — 2200 yoshda» tanlovlarida 1-o‘rin.",
+    aw_5_p: "Toshkent davlat madaniyat instituti maqtov yorlig‘i (2008) va Respublika Ulug‘bek jamg‘armasi faxriy yorlig‘i (2001).",
+    sw_1_t: "KARMAT & ARMAT / ARMAT-U", sw_3_t: "E-SUD",
+    sw_4_p: "DGU 05707 · <a href=\"https://doi.org/10.5281/zenodo.21396038\" target=\"_blank\" style=\"color:var(--cyan);text-decoration:underline\">10.5281/zenodo.21396038</a>",
+    cmd_ph: "Bo‘limga o‘tish (about, ai, publications, contact)...",
+    contact_err: "Yuborishda xatolik. h.islomova@softtelecom.uz ga yozing.",
   },
   ru: {
     page_title: "Хилола Исломова | AI Systems & Research Account",
@@ -1155,10 +1276,65 @@ const i18n = {
     source_lbl: "Источник", dl_lbl: "TXT", bib_lbl: "BibTeX",
     nav_home: "Главная", nav_about: "Биография", nav_projects: "Проекты", nav_publications: "Публикации", nav_software: "Разработки", nav_ai: "AI Lab", nav_awards: "Награды", nav_contact: "Контакты",
     hero_eyebrow: "AI-NATIVE SYSTEMS ACCOUNT · RUNTIME VERIFICATION ACTIVE",
-    hero_subtitle: "Autonomous AI Agents · Systems Architecture · KARMAT Co-Developer",
+    hero_subtitle: "Автономные AI-агенты · Архитектура систем · Соразработчик KARMAT",
+    hero_intro: "Хилола Исломова (род. 14 апреля 1987 г., махалля Ургуч, Пахтачийский район, Самаркандская область) — независимый исследователь в области информатизации, одна из разработчиков системы KARMAT. Автор 24 учебно-методических пособий и монографий, а также 177 научных статей и тезисов (82 индексированы в каталоге).",
+    tag_1: "Независимый исследователь", tag_2: "IT-специалист", tag_3: "Frontend-разработчик", tag_4: "Стипендиат им. Навои", tag_5: "Старший преподаватель",
     btn_pub: "Каталог публикаций ↓", btn_ai: "AI Lab & Симулятор",
+    photo_fallback: "profile.jpg не загружен", photo_role: "Исследователь AI-систем · Старший преподаватель",
+    stat_1: "Пособия и монографии", stat_2: "Статьи и тезисы", stat_3: "Гос. свидетельство DGU", stat_4_val: "Лауреат", stat_4: "Гос. стипендия Навои",
+    about_label: "БИОГРАФИЯ", about_title: "Обо мне",
+    about_p1: "<b>Хилола Эшхоновна Исломова</b> (род. 14 апреля 1987 г., Самаркандская область, Пахтачийский район, махалля Ургуч) — независимый исследователь в области информатизации, старший преподаватель кафедры «Информационные технологии» Института переподготовки и повышения квалификации кадров системы высшего образования. Одна из разработчиков автоматизированной системы корпоративных ИРЦ (<b>KARMAT</b>).",
+    about_p2: "Работала аналитиком, тестировщиком ПО (QA) и Frontend-разработчиком в сфере биллинговых и CRM-систем. В магистерской диссертации исследовала цифровизацию литературного наследия Алишера Навои, разработку электронной библиотеки и совершенствование механизмов поиска.",
+    about_p3: "Учебно-методические работы включены в список рекомендуемой литературы сборника учебных программ <b>40320201 — «Библиотековедение»</b>, подготовленного в 2024 году Институтом развития профессионального образования.",
+    motto_text: "«Вносить вклад в развитие информационного общества через цифровизацию знаний, совершенствование технологий и создание инновационных решений.»",
+    about_goal: "<b>Текущее направление исследований:</b> разработка архитектуры автономного AI-агента, способного принимать решения, проверять собственные действия, выявлять ошибки и безопасно их исправлять.",
+    tl_label: "ОБРАЗОВАНИЕ И КАРЬЕРА", tl_title: "Биографическая хронология",
+    tl_1: "Академический лицей им. С. Х. Сирожиддинова при Национальном университете Узбекистана.",
+    tl_2: "Ташкентский государственный институт культуры им. Абдуллы Кадыри — бакалавриат и магистратура.",
+    tl_3: "Старший преподаватель сети повышения квалификации при ТУИТ им. Мухаммада аль-Хоразмий.",
+    tl_4: "Кафедра «ИТ в управлении» Института переподготовки и повышения квалификации кадров ССПО.",
+    tl_5: "Заведующая отделом ИРЦ Узбекского государственного университета мировых языков.",
+    tl_6: "Инженер высшей категории филиала «Биллинг Телеком» АК «Узбектелеком».",
+    skill_1: "Анализ информационных систем", skill_2: "Проектирование баз данных", skill_3: "Биллинговые и CRM-системы", skill_4: "Тестирование ПО", skill_5: "Frontend-разработка", skill_6: "Платформы электронных библиотек", skill_7: "Архитектура AI-агентов",
+    proj_label: "НАУЧНАЯ ДЕЯТЕЛЬНОСТЬ", proj_title: "Научные и грантовые проекты",
+    proj_1_t: "Обеспечение информационной безопасности информационно-библиотечных сетей", proj_1_p: "В 2012–2016 гг. в рамках грантового проекта, финансируемого Комитетом по координации развития науки и технологий при Кабинете Министров РУз, совместно с Ташкентским университетом информационных технологий им. Мухаммада аль-Хоразмий вела исследования по обеспечению информационной безопасности информационно-библиотечных сетей. В этот период исследования в ТУИТ по информационной безопасности велись под руководством С. К. Ганиева, М. М. Каримова и К. А. Ташева, а по корпоративным библиотечным системам и сетям — под руководством М. А. Рахматуллаева. Опубликованы учебники и научные труды по безопасности баз данных, компьютерных сетей и защите корпоративных библиотечных систем. [35][36][37]",
+    proj_2_t: "Виртуальная корпоративная библиотечная система", proj_2_p: "В 2013–2014 гг. работала младшим научным сотрудником в Фундаментальной библиотеке Академии наук РУз в проекте «Виртуальная корпоративная система Фундаментальной библиотеки АН РУз и библиотек научно-исследовательских институтов». Участвовала в интеграции информационных ресурсов, формировании виртуальной корпоративной системы и совершенствовании библиотечного обслуживания. [38]",
+    proj_3_t: "Информационная сеть электронных библиотек системы ССПО", proj_3_p: "В 2013–2014 гг. в Институте повышения квалификации и переподготовки кадров системы среднего специального, профессионального образования участвовала в грантовом проекте Комитета по координации развития науки и технологий «Информационная сеть электронных библиотек системы ССПО». Принимала участие в разработке единой корпоративной электронной библиотеки для централизованного доступа к ресурсам, а также в организации учебных занятий и развитии компетенций сотрудников ИРЦ.",
+    proj_4_t: "База авторитетных записей выдающихся личностей Узбекистана", proj_4_p: "В 2012–2014 гг. работала младшим научным сотрудником в Узбекском государственном институте искусств и культуры в проекте \"Электронная база данных на основе авторитетных записей выдающихся личностей Узбекистана\". [39]", proj_5_t: "«Партнёрство в сфере верховенства закона в Узбекистане» (E-SUD)", proj_5_p: "В 2017 году участвовала в совместном проекте Верховного суда Республики Узбекистан, USAID и ПРООН \"Партнёрство в сфере верховенства закона в Узбекистане\".",
+    ai_title: "Лаборатория ИИ", ai_desc: "Архитектура AI-агента, который автономно работает в информационных системах, проверяет свои решения, выявляет ошибки и безопасно их исправляет.",
+    ai_goal_title: "Цель исследования", ai_goal_desc: "Механизмы принятия решений, самоконтроля и верификации результатов интеллектуальных агентов.",
+    ai_res_title: "Ожидаемый научный результат", ai_res_desc: "Архитектура агентов, обеспечивающая надежность, управляемость и безопасность.",
+    ai_p1: "Автономное принятие решений", ai_p2: "Самопроверка решений", ai_p3: "Обнаружение и анализ ошибок", ai_p4: "Механизмы безопасного исправления", ai_p5: "Интеллектуальный мониторинг",
+    dir_1: "Автоматизация библиотечных систем", dir_2: "Электронные библиотеки и цифровые ресурсы", dir_3: "Библиографические и авторитетные базы данных", dir_4: "Информационная безопасность и управление БД", dir_5: "Разработка и тестирование ПО", dir_6: "Искусственный интеллект и автономные агенты",
+    pub_label: "НАУЧНОЕ НАСЛЕДИЕ И КАТАЛОГ", pub_title: "Каталог научных статей и публикаций", pub_desc: "Полный библиографический каталог без дубликатов (82 записи). Доступны поиск, пагинация и экспорт в CSV, TXT и BibTeX.",
+    scholar_title: "Хилола Эшхоновна Исломова — Научный профиль",
     tab_all: "Все", tab_mono: "Монографии", tab_conf: "Конференции", tab_journal: "Журналы", tab_infocom: "infoCOM.uz", tab_press: "Пресса",
-    auto_dl: "Автозагрузка", search_ph: "Поиск по названию, году или DOI...", search_empty: "Публикации не найдены."
+    auto_dl: "Автозагрузка", search_ph: "Поиск по названию, журналу, году или DOI...", search_empty: "Публикации не найдены.",
+    refs_summary: "Список источников (50 источников)",
+    sw_label: "ТЕХНОЛОГИЧЕСКИЕ РЕШЕНИЯ", sw_title: "Программные разработки",
+    sw_1_body: "Автоматизированная система корпоративных информационно-ресурсных центров: электронная каталогизация, базы данных и внедрение.",
+    billing_title: "Биллинговые системы", billing_desc: "Анализ, техническая документация, тестирование и руководства по телекоммуникационным биллинговым системам.",
+    esud_desc: "Пользовательские возможности и публикации по национальной электронной системе правосудия.",
+    sw_2_t: "Свидетельство и DOI",
+    aw_label: "ПРОФЕССИОНАЛЬНЫЕ ДОСТИЖЕНИЯ", aw_title: "Награды и признание",
+    con_label: "КОНТАКТЫ", con_title: "Связаться", con_box_t: "Открыта к сотрудничеству", con_box_p: "Сотрудничество в области научных исследований, AI-агентов, цифровых библиотек и системного анализа.",
+    form_name: "Ваше имя и фамилия", form_email: "Электронная почта", form_subject: "Тема", form_msg: "Текст сообщения", form_submit: "Отправить сообщение",
+    form_success: "Ваше сообщение успешно отправлено!",
+    footer_sub: "AI-Native Academic Bento Account", back_top: "Наверх ↑",
+    sim_title: "5-шаговый симулятор аудита агента",
+    sim_preset_normal: "Обычная задача", sim_preset_inj: "Prompt injection", sim_preset_drift: "Дрейф схемы",
+    sim_next: "Следующий шаг",
+    m_block_lbl: "Изоляция политик", m_lat_lbl: "Задержка проверки p95", m_roll_lbl: "Целостность отката", m_trace_lbl: "Артефакт контракта",
+    pager_tpl: "Страница {p} / {t}", toast_bib: "BibTeX скопирован",
+    aw_1_t: "Лауреат государственной стипендии им. Алишера Навои", aw_1_p: "Лауреат государственной стипендии согласно приказу № 387 от 4 ноября 2009 года.",
+    aw_2_p: "Сертификат Гёте-института и Национальной библиотеки Узбекистана.",
+    aw_3_p: "Сертификат Республиканского центра сводного электронного каталога.",
+    aw_4_p: "1-е место в конкурсах «Qomusimiz — nomusimiz» и «Ташкенту — 2200 лет».",
+    aw_5_p: "Почётная грамота Ташкентского государственного института культуры (2008) и Республиканского фонда Улугбека (2001).",
+    sw_1_t: "KARMAT & ARMAT / ARMAT-U", sw_3_t: "E-SUD",
+    sw_4_p: "DGU 05707 · <a href=\"https://doi.org/10.5281/zenodo.21396038\" target=\"_blank\" style=\"color:var(--cyan);text-decoration:underline\">10.5281/zenodo.21396038</a>",
+    cmd_ph: "Переход к разделу (about, ai, publications, contact)...",
+    contact_err: "Ошибка отправки. Напишите на h.islomova@softtelecom.uz.",
   },
   en: {
     page_title: "Hilola Islomova | AI Systems & Research Account",
@@ -1168,9 +1344,64 @@ const i18n = {
     nav_home: "Home", nav_about: "Bio", nav_projects: "Projects", nav_publications: "Publications", nav_software: "Software", nav_ai: "AI Lab", nav_awards: "Awards", nav_contact: "Contact",
     hero_eyebrow: "AI-NATIVE SYSTEMS ACCOUNT · RUNTIME VERIFICATION ACTIVE",
     hero_subtitle: "Autonomous AI Agents · Systems Architecture · KARMAT Co-Developer",
+    hero_intro: "Hilola Islomova (born April 14, 1987, Urguch, Pakhtachi District, Samarkand Region) is an independent researcher in informatization and a co-developer of the KARMAT system. Author of 24 manuals and monographs and 177+ scholarly papers and abstracts (82 indexed in catalog).",
+    tag_1: "Independent Researcher", tag_2: "IT Specialist", tag_3: "Frontend Developer", tag_4: "Navoi State Scholar", tag_5: "Senior Lecturer",
     btn_pub: "Publications Catalog ↓", btn_ai: "AI Lab & Simulator",
+    photo_fallback: "profile.jpg not loaded", photo_role: "AI Systems Researcher · Senior Lecturer",
+    stat_1: "Manuals & Monographs", stat_2: "Papers & Abstracts", stat_3: "DGU State Certificate", stat_4_val: "Laureate", stat_4: "Navoi State Scholarship",
+    about_label: "BIOGRAPHY", about_title: "About Me",
+    about_p1: "<b>Hilola Eshxonovna Islomova</b> (born April 14, 1987, Samarkand Region, Pakhtachi District, Urguch) is an independent researcher in informatization and Senior Lecturer at the Department of Information Technologies, Institute for Retraining and Advanced Training of Higher Education Personnel. Co-developer of the <b>KARMAT</b> automated library system.",
+    about_p2: "Experienced as a systems analyst, QA software tester, and Frontend Developer in billing and CRM domains. Her master's thesis focused on digitizing Alisher Navoi's literary heritage, building digital library platforms, and improving search mechanisms.",
+    about_p3: "Her methodological works were included in the recommended reading list of the <b>40320201 — Library Science</b> curriculum compiled in 2024 by the Institute for the Development of Professional Education.",
+    motto_text: "“Contributing to the development of the information society through knowledge digitization, technological refinement, and innovative engineering.”",
+    about_goal: "<b>Current research focus:</b> designing autonomous AI agent architectures capable of self-verifying decisions, detecting faults, and performing safe runtime remediation.",
+    tl_label: "EDUCATION & CAREER", tl_title: "Biographical Timeline",
+    tl_1: "S. H. Sirojiddinov Academic Lyceum under the National University of Uzbekistan.",
+    tl_2: "Tashkent State Institute of Culture named after Abdulla Qodiriy — Bachelor's & Master's degrees.",
+    tl_3: "Senior Lecturer at the retraining network under TUIT named after Muhammad al-Khwarizmi.",
+    tl_4: "Department of IT in Management, Institute for Retraining of Secondary Specialized Education Personnel.",
+    tl_5: "Head of Department at the Information Resource Center, Uzbekistan State World Languages University.",
+    tl_6: "Lead Engineer at the Billing Telecom branch of Uzbektelecom JSC.",
+    skill_1: "Information Systems Analysis", skill_2: "Database Architecture", skill_3: "Billing & CRM Systems", skill_4: "Software QA Testing", skill_5: "Frontend Development", skill_6: "Digital Library Platforms", skill_7: "AI Agent Architectures",
+    proj_label: "RESEARCH ACTIVITY", proj_title: "Scientific & Grant Projects",
+    proj_1_t: "Information Security of Information-Library Networks", proj_1_p: "In 2012–2016, under a grant project funded by the Committee for Coordination of Science and Technology Development under the Cabinet of Ministers of Uzbekistan, conducted research in collaboration with Tashkent University of Information Technologies named after Muhammad al-Khwarizmi on securing information-library networks. During this period, information security research at TUIT was led by S. K. Ganiyev, M. M. Karimov, and K. A. Tashev, while corporate library systems and networks research was led by M. A. Rahmatullayev, resulting in textbooks and scholarly works on database/network security and system protection. [35][36][37]",
+    proj_2_t: "Virtual Corporate Library System", proj_2_p: "In 2013–2014, served as a junior researcher at the Fundamental Library of the Academy of Sciences of Uzbekistan on the project \"Virtual Corporate System of the Fundamental Library of the Academy of Sciences and Research Institute Libraries,\" focusing on resource integration, building the virtual corporate library, and improving services. [38]",
+    proj_3_t: "Electronic Library Information Network for Secondary Specialized & Vocational Education", proj_3_p: "In 2013–2014, at the Institute for Retraining and Advanced Training of Personnel in Secondary Specialized and Vocational Education, participated in the grant project \"Electronic Library Information Network of the SSVE System.\" Contributed to developing a unified corporate e-library for centralized access and organized training sessions to build professional competencies of IRC staff.",
+    proj_4_t: "Authority Records Database of Prominent Figures of Uzbekistan", proj_4_p: "In 2012–2014, served as a junior researcher at the Uzbekistan State Institute of Arts and Culture on the project \"Electronic Database Based on Authority Records of Prominent Figures of Uzbekistan.\" [39]", proj_5_t: "Rule of Law Partnership in Uzbekistan (E-SUD)", proj_5_p: "In 2017, participated in the joint project \"Rule of Law Partnership in Uzbekistan\" implemented by the Supreme Court of Uzbekistan, USAID, and UNDP.",
+    ai_title: "Artificial Intelligence Lab", ai_desc: "Autonomous AI agent architecture that operates within information systems, verifies its decisions, detects errors, and applies safe fixes.",
+    ai_goal_title: "Research Objective", ai_goal_desc: "Mechanisms for autonomous decision-making, self-control, and runtime verification in intelligent agents.",
+    ai_res_title: "Expected Outcome", ai_res_desc: "A reliable, controllable, and security-enforced autonomous agent architecture.",
+    ai_p1: "Autonomous decision-making", ai_p2: "Self-verification of decisions", ai_p3: "Error detection & analysis", ai_p4: "Safe remediation mechanisms", ai_p5: "Intelligent monitoring",
+    dir_1: "Library system automation", dir_2: "Digital libraries & resources", dir_3: "Bibliographic & authority databases", dir_4: "Information security & DB management", dir_5: "Software engineering & QA testing", dir_6: "Artificial intelligence & autonomous agents",
+    pub_label: "SCHOLARLY HERITAGE & CATALOG", pub_title: "Scientific Publications Catalog", pub_desc: "Deduplicated bibliographic catalog (82 entries) with search, pagination, and CSV, TXT, and BibTeX export.",
+    scholar_title: "Hilola Eshxonovna Islomova — Research Profile",
     tab_all: "All", tab_mono: "Monographs", tab_conf: "Conferences", tab_journal: "Journals", tab_infocom: "infoCOM.uz", tab_press: "Press",
-    auto_dl: "Auto-download", search_ph: "Search by title, year, or DOI...", search_empty: "No matching publications."
+    auto_dl: "Auto-download", search_ph: "Search by title, journal, year, or DOI...", search_empty: "No matching publications found.",
+    refs_summary: "References List (50 sources)",
+    sw_label: "TECHNOLOGICAL SOLUTIONS", sw_title: "Software Developments",
+    sw_1_body: "Automated system for corporate information resource centers: electronic cataloging, databases, and deployment.",
+    billing_title: "Billing Systems", billing_desc: "Analysis, technical documentation, QA testing, and user manuals for telecom billing systems.",
+    esud_desc: "User capabilities and publications on the national electronic justice information system.",
+    sw_2_t: "Certificate & DOI",
+    aw_label: "PROFESSIONAL ACHIEVEMENTS", aw_title: "Awards & Recognition",
+    con_label: "CONTACT", con_title: "Get in Touch", con_box_t: "Open to Collaboration", con_box_p: "Collaboration on AI agents, digital libraries, scholarly research, and systems analysis.",
+    form_name: "Your full name", form_email: "Email address", form_subject: "Subject", form_msg: "Message", form_submit: "Send message",
+    form_success: "Your message has been sent successfully!",
+    footer_sub: "AI-Native Academic Bento Account", back_top: "Back to top ↑",
+    sim_title: "5-Step Agent Audit Simulator",
+    sim_preset_normal: "Normal task", sim_preset_inj: "Prompt injection", sim_preset_drift: "Schema drift",
+    sim_next: "Next step",
+    m_block_lbl: "Policy containment", m_lat_lbl: "Verify p95 latency", m_roll_lbl: "Rollback integrity", m_trace_lbl: "Contract artifact",
+    pager_tpl: "Page {p} / {t}", toast_bib: "BibTeX copied",
+    aw_1_t: "Alisher Navoi State Scholarship Laureate", aw_1_p: "Awarded state scholarship laureate under Order No. 387 of November 4, 2009.",
+    aw_2_p: "Certificate from Goethe-Institut and National Library of Uzbekistan.",
+    aw_3_p: "Certificate from Republican Union Electronic Catalog Center.",
+    aw_4_p: "1st place in \"Qomusimiz — nomusimiz\" and \"Tashkent — 2200 Years\" contests.",
+    aw_5_p: "Commendation from Tashkent State Institute of Culture (2008) and Honorary Diploma from Ulugbek Foundation (2001).",
+    sw_1_t: "KARMAT & ARMAT / ARMAT-U", sw_3_t: "E-SUD",
+    sw_4_p: "DGU 05707 · <a href=\"https://doi.org/10.5281/zenodo.21396038\" target=\"_blank\" style=\"color:var(--cyan);text-decoration:underline\">10.5281/zenodo.21396038</a>",
+    cmd_ph: "Jump to section (about, ai, publications, contact)...",
+    contact_err: "Submission error. Please write to h.islomova@softtelecom.uz.",
   }
 };
 
@@ -1232,7 +1463,7 @@ function renderPublications() {
       </div>`;
     el.querySelector('.btn-bib').addEventListener('click', () => {
       navigator.clipboard?.writeText(toBib(item, idx));
-      showToast('BibTeX nusxalandi');
+      showToast((i18n[currentLang] || i18n.uz).toast_bib);
     });
     el.querySelector('.btn-txt').addEventListener('click', () => downloadFile(`${item.title}\n${item.meta}`, `pub_${item.year}.txt`, 'text/plain;charset=utf-8'));
     pubList.appendChild(el);
@@ -1293,7 +1524,7 @@ contactForm.addEventListener('submit', async e => {
       const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) });
       if (!res.ok) throw new Error('err');
     } catch {
-      formFeedback.hidden = false; formFeedback.textContent = 'Yuborishda xatolik. h.islomova@softtelecom.uz ga yozing.'; return;
+      formFeedback.hidden = false; formFeedback.textContent = (i18n[currentLang] || i18n.uz).contact_err; return;
     }
   }
   formFeedback.hidden = false; contactForm.reset();
@@ -1302,4 +1533,3 @@ contactForm.addEventListener('submit', async e => {
 applyLang(currentLang);
 </script>
 </body>
-</html>
